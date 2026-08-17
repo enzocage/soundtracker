@@ -1,0 +1,20 @@
+# Temporary downloads and scratch data
+scratch/
+*.lha
+*.zip
+*.tar.gz
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.bak

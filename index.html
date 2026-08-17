@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ultimate Soundtracker v1.21 - Karsten Obarski (1987)</title>
+  <meta name="description" content="Authentic Commodore Amiga recreation of Karsten Obarski's The Ultimate Soundtracker (1987) with Paula 4-channel sound chip emulation, original music collection, and ST-01..ST-05 sample library.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+
+  <div class="crt-monitor crt-scanlines" id="main-monitor">
+    
+    <!-- Soundtracker Main Workbench Screen -->
+    <div class="soundtracker-board" id="soundtracker-ui">
+      
+      <!-- Top Control Deck -->
+      <div class="top-deck">
+        
+        <!-- Parameter Column (Left) -->
+        <div class="param-grid">
+          <!-- POSITION -->
+          <div class="param-row">
+            <span class="param-label">POSITION</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-position">0000</span>
+              <button class="param-btn" id="btn-pos-inc" title="Position Up">+</button>
+              <button class="param-btn" id="btn-pos-dec" title="Position Down">-</button>
+            </div>
+          </div>
+          <!-- PATTERN -->
+          <div class="param-row">
+            <span class="param-label">PATTERN</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-pattern">0000</span>
+              <button class="param-btn" id="btn-pat-inc" title="Pattern Up">+</button>
+              <button class="param-btn" id="btn-pat-dec" title="Pattern Down">-</button>
+            </div>
+          </div>
+          <!-- LENGHT (Original typo preserved) -->
+          <div class="param-row">
+            <span class="param-label">LENGHT</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-songlen">0001</span>
+              <button class="param-btn" id="btn-len-inc" title="Song Length Up">+</button>
+              <button class="param-btn" id="btn-len-dec" title="Song Length Down">-</button>
+            </div>
+          </div>
+          <!-- PRESET -->
+          <div class="param-row">
+            <span class="param-label">PRESET</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-preset">0001</span>
+              <button class="param-btn" id="btn-preset-inc" title="Preset Up">+</button>
+              <button class="param-btn" id="btn-preset-dec" title="Preset Down">-</button>
+            </div>
+          </div>
+          <!-- SOUND -->
+          <div class="param-row">
+            <span class="param-label">SOUND</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-sound">0001</span>
+              <button class="param-btn" id="btn-sound-inc" title="Sound Up">+</button>
+              <button class="param-btn" id="btn-sound-dec" title="Sound Down">-</button>
+            </div>
+          </div>
+          <!-- SAMPLE LENGHT -->
+          <div class="param-row">
+            <span class="param-label">LENGHT</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-sample-len">0000</span>
+              <button class="param-btn" id="btn-slen-inc" title="Sample Length Up">+</button>
+              <button class="param-btn" id="btn-slen-dec" title="Sample Length Down">-</button>
+            </div>
+          </div>
+          <!-- VOLUME -->
+          <div class="param-row">
+            <span class="param-label">VOLUME</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-volume">0064</span>
+              <button class="param-btn" id="btn-vol-inc" title="Volume Up">+</button>
+              <button class="param-btn" id="btn-vol-dec" title="Volume Down">-</button>
+            </div>
+          </div>
+          <!-- REPEAT -->
+          <div class="param-row">
+            <span class="param-label">REPEAT</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-repeat">0000</span>
+              <button class="param-btn" id="btn-rep-inc" title="Repeat Offset Up">+</button>
+              <button class="param-btn" id="btn-rep-dec" title="Repeat Offset Down">-</button>
+            </div>
+          </div>
+          <!-- REPLEN -->
+          <div class="param-row">
+            <span class="param-label">REPLEN</span>
+            <div class="param-value-box">
+              <span class="param-value" id="val-replen">0001</span>
+              <button class="param-btn" id="btn-replen-inc" title="Repeat Length Up">+</button>
+              <button class="param-btn" id="btn-replen-dec" title="Repeat Length Down">-</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Master Transport Buttons -->
+        <div class="master-buttons">
+          <button class="amiga-btn" id="btn-play-pattern">PATTERN</button>
+          <button class="amiga-btn" id="btn-play-song">PLAY</button>
+          <button class="amiga-btn" id="btn-stop">STOP</button>
+          <button class="amiga-btn" id="btn-edit">EDIT</button>
+        </div>
+
+        <!-- Action / Disk Buttons -->
+        <div class="action-buttons">
+          <button class="amiga-btn action-btn" id="btn-use-preset">
+            <span>USE PRESET</span> <span class="shortcut-key">U</span>
+          </button>
+          <button class="amiga-btn action-btn" id="btn-save-song">
+            <span>SAVE SONG</span> <span class="shortcut-key">S</span>
+          </button>
+          <button class="amiga-btn action-btn" id="btn-load-song">
+            <span>LOAD SONG</span> <span class="shortcut-key">L</span>
+          </button>
+          <button class="amiga-btn action-btn" id="btn-load-sample">
+            <span>LOAD SAMPLE</span> <span class="shortcut-key">L</span>
+          </button>
+        </div>
+
+        <!-- Logo & Quick Tools Box -->
+        <div class="logo-box">
+          <div class="obarski-title">THE ULTIMATE<br>SOUNDTRACKER</div>
+          <div class="obarski-subtitle">1987 by Karsten Obarski &nbsp; <span id="clock-mode-label">V1.21 PAL</span></div>
+          
+          <div class="extra-toolbar">
+            <button class="amiga-btn tool-btn" id="btn-open-jukebox" title="Karsten Obarski Song Collection">🎵 OBARSKI JUKEBOX</button>
+            <button class="amiga-btn tool-btn" id="btn-open-sample-browser" title="Original ST-01..ST-05 Sample Disks">🎹 ST SAMPLE DISKS</button>
+            <button class="amiga-btn tool-btn" id="btn-open-wave-editor" title="Sample Waveform Editor & Synth">🌊 SAMPLE EDITOR</button>
+            <button class="amiga-btn tool-btn" id="btn-toggle-filter" title="Toggle Amiga Low-Pass Audio Filter">
+              <span class="led-indicator active" id="filter-led"></span>FILTER
+            </button>
+            <button class="amiga-btn tool-btn" id="btn-toggle-crt" title="Toggle CRT Scanline Effect">📺 CRT</button>
+            <button class="amiga-btn tool-btn" id="btn-open-help" title="Keyboard Tracker Shortcuts">❓ HELP</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Song Name Display Bar -->
+      <div class="info-bar">
+        <span class="info-label">SONGNAME :</span>
+        <input type="text" class="info-input" id="song-name-input" maxlength="20" value="UNTITLED SONG" spellcheck="false">
+      </div>
+
+      <!-- Sample Name Display Bar -->
+      <div class="info-bar">
+        <span class="info-label">SAMPLENAME :</span>
+        <input type="text" class="info-input" id="sample-name-input" maxlength="22" value="EMPTY SAMPLE" spellcheck="false">
+      </div>
+
+      <!-- 4-Channel Header with Real-Time Oscilloscopes -->
+      <div class="channels-header">
+        <div class="channel-step-col">
+          <span id="current-step-display">00</span>
+        </div>
+
+        <!-- Channel 1: Melody -->
+        <div class="channel-deck" data-channel="0">
+          <div class="channel-title-row" title="Channel 1 (Left)">
+            <span class="channel-title">Melody</span>
+            <span class="channel-mute-badge" id="mute-ch0" title="Click to Mute/Unmute">L</span>
+          </div>
+          <div class="oscilloscope-box">
+            <canvas class="oscilloscope-canvas" id="scope-ch0" width="220" height="70"></canvas>
+          </div>
+        </div>
+
+        <!-- Channel 2: Accompany -->
+        <div class="channel-deck" data-channel="1">
+          <div class="channel-title-row" title="Channel 2 (Right)">
+            <span class="channel-title">Accompany</span>
+            <span class="channel-mute-badge" id="mute-ch1" title="Click to Mute/Unmute">R</span>
+          </div>
+          <div class="oscilloscope-box">
+            <canvas class="oscilloscope-canvas" id="scope-ch1" width="220" height="70"></canvas>
+          </div>
+        </div>
+
+        <!-- Channel 3: Bass -->
+        <div class="channel-deck" data-channel="2">
+          <div class="channel-title-row" title="Channel 3 (Right)">
+            <span class="channel-title">Bass</span>
+            <span class="channel-mute-badge" id="mute-ch2" title="Click to Mute/Unmute">R</span>
+          </div>
+          <div class="oscilloscope-box">
+            <canvas class="oscilloscope-canvas" id="scope-ch2" width="220" height="70"></canvas>
+          </div>
+        </div>
+
+        <!-- Channel 4: Percussions -->
+        <div class="channel-deck" data-channel="3">
+          <div class="channel-title-row" title="Channel 4 (Left)">
+            <span class="channel-title">Percussions</span>
+            <span class="channel-mute-badge" id="mute-ch3" title="Click to Mute/Unmute">L</span>
+          </div>
+          <div class="oscilloscope-box">
+            <canvas class="oscilloscope-canvas" id="scope-ch3" width="220" height="70"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pattern Matrix Editor -->
+      <div class="pattern-matrix-container" id="pattern-viewport">
+        <div class="pattern-rows-wrapper" id="pattern-matrix">
+          <!-- Dynamically generated rows 00 to 63 -->
+        </div>
+      </div>
+
+      <!-- Interactive Virtual Piano Keys Bar -->
+      <div class="piano-keyboard-bar" id="piano-keyboard">
+        <!-- Generated via JS for interactive clicking & tracker key preview -->
+      </div>
+
+      <!-- Bottom Status Bar -->
+      <div class="soundtracker-footer">
+        <div>
+          <span>PAULA: 4-CH 8-BIT STEREO (L-R-R-L)</span> | 
+          <span id="audio-rate-status">44.1 kHz</span> | 
+          <span id="mod-format-badge">ST-15 FORMAT</span>
+        </div>
+        <div>
+          <span>BPM: <span id="status-bpm">125</span></span> | 
+          <span>SPEED: <span id="status-speed">6</span></span> | 
+          <span>OCTAVE: <span id="status-octave">2</span></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MODAL: Karsten Obarski Jukebox -->
+  <div class="amiga-modal-overlay hidden" id="modal-jukebox">
+    <div class="amiga-modal-window">
+      <div class="modal-header">
+        <span>🎵 KARSTEN OBARSKI COMPLETE DISCOGRAPHY (1987-1990)</span>
+        <button class="modal-close-btn" id="close-jukebox">X</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin-bottom: 10px;">Select any original Karsten Obarski module to instantly load and play:</p>
+        <div class="jukebox-grid" id="jukebox-song-list">
+          <!-- Populated from assets/songs.json -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: ST-01..ST-05 Sample Disk Browser -->
+  <div class="amiga-modal-overlay hidden" id="modal-sample-browser">
+    <div class="amiga-modal-window">
+      <div class="modal-header">
+        <span>🎹 ORIGINAL SOUNDTRACKER SAMPLE DISKS (ST-01 .. ST-05)</span>
+        <button class="modal-close-btn" id="close-sample-browser">X</button>
+      </div>
+      <div class="modal-body">
+        <div class="disk-tabs" id="disk-tabs">
+          <button class="disk-tab active" data-disk="ST-01">ST-01 (CLASSIC)</button>
+          <button class="disk-tab" data-disk="ST-02">ST-02 (SYNTH & BASS)</button>
+          <button class="disk-tab" data-disk="ST-03">ST-03 (INSTRUMENTS)</button>
+          <button class="disk-tab" data-disk="ST-04">ST-04 (DRUMS & FX)</button>
+          <button class="disk-tab" data-disk="ST-05">ST-05 (ORCHESTRA)</button>
+        </div>
+        <div style="margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center;">
+          <input type="text" id="sample-search-input" placeholder="Search sample name..." style="padding: 4px 8px; font-family: var(--font-amiga); width: 250px;">
+          <span>Target Preset Slot: <strong id="target-preset-slot-label">Preset 1</strong></span>
+        </div>
+        <div style="max-height: 400px; overflow-y: auto;">
+          <table class="sample-list-table">
+            <thead>
+              <tr>
+                <th>Sample Name</th>
+                <th>Length</th>
+                <th>Loop Start</th>
+                <th>Loop Length</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="sample-disk-tbody">
+              <!-- Populated from assets/samples.json -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Sample Waveform Editor & Synth -->
+  <div class="amiga-modal-overlay hidden" id="modal-wave-editor">
+    <div class="amiga-modal-window">
+      <div class="modal-header">
+        <span>🌊 SAMPLE WAVEFORM EDITOR & SYNTHESIZER</span>
+        <button class="modal-close-btn" id="close-wave-editor">X</button>
+      </div>
+      <div class="modal-body">
+        <div class="wave-editor-canvas-box">
+          <canvas class="wave-editor-canvas" id="wave-editor-canvas" width="800" height="180"></canvas>
+        </div>
+        <div class="wave-controls">
+          <button class="amiga-btn tool-btn" id="btn-wave-play">▶ PLAY SAMPLE</button>
+          <button class="amiga-btn tool-btn" id="btn-gen-sine">GENERATE SINE</button>
+          <button class="amiga-btn tool-btn" id="btn-gen-square">GENERATE SQUARE</button>
+          <button class="amiga-btn tool-btn" id="btn-gen-saw">GENERATE SAWTOOTH</button>
+          <button class="amiga-btn tool-btn" id="btn-gen-noise">GENERATE NOISE</button>
+          <button class="amiga-btn tool-btn" id="btn-wave-normalize">NORMALIZE</button>
+          <button class="amiga-btn tool-btn" id="btn-wave-clear">CLEAR</button>
+        </div>
+        <p style="font-size: 13px; margin-top: 6px;">💡 You can directly click & drag with the mouse on the waveform canvas above to draw custom 8-bit sound waves!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Disk Operations / Load & Save -->
+  <div class="amiga-modal-overlay hidden" id="modal-disk-ops">
+    <div class="amiga-modal-window">
+      <div class="modal-header">
+        <span id="disk-ops-title">💾 DISK OPERATIONS</span>
+        <button class="modal-close-btn" id="close-disk-ops">X</button>
+      </div>
+      <div class="modal-body" id="disk-ops-body">
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <div>
+            <h3>📁 Load External .MOD / Song:</h3>
+            <p style="font-size: 13px; margin: 4px 0 8px 0;">Load any 15-sample Soundtracker or 31-sample ProTracker .MOD file from your computer:</p>
+            <input type="file" id="file-mod-input" accept=".mod" style="font-family: var(--font-amiga);">
+          </div>
+          <hr style="border: 1px solid var(--amiga-black);">
+          <div>
+            <h3>💾 Export Current Song as .MOD:</h3>
+            <p style="font-size: 13px; margin: 4px 0 8px 0;">Save standard Amiga binary MOD file compatible with real Amiga hardware, OpenMPT, VLC, and XMPlay:</p>
+            <button class="amiga-btn" id="btn-export-mod-file" style="padding: 6px 16px; height: auto;">DOWNLOAD .MOD FILE</button>
+          </div>
+          <hr style="border: 1px solid var(--amiga-black);">
+          <div>
+            <h3>🔊 Export as WAV Audio:</h3>
+            <p style="font-size: 13px; margin: 4px 0 8px 0;">Render the current song to standard 16-bit Stereo WAV audio:</p>
+            <button class="amiga-btn" id="btn-export-wav-file" style="padding: 6px 16px; height: auto;">DOWNLOAD .WAV AUDIO</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Tracker Keymap Guide & Help -->
+  <div class="amiga-modal-overlay hidden" id="modal-help">
+    <div class="amiga-modal-window">
+      <div class="modal-header">
+        <span>❓ TRACKER KEYBOARD GUIDE & EFFECTS MANUAL</span>
+        <button class="modal-close-btn" id="close-help">X</button>
+      </div>
+      <div class="modal-body">
+        <h3 style="margin-bottom: 8px;">🎹 Note Entry Piano Keyboard:</h3>
+        <p style="margin-bottom: 12px; font-size: 14px; line-height: 1.4;">
+          <strong>Octave 1:</strong> Z=C, S=C#, X=D, D=D#, C=E, V=F, G=F#, B=G, H=G#, N=A, J=A#, M=B<br>
+          <strong>Octave 2:</strong> Q=C, 2=C#, W=D, 3=D#, E=E, R=F, 5=F#, T=G, 6=G#, Y=A, 7=A#, U=B<br>
+          <strong>Octave 3:</strong> I=C, 9=C#, O=D, 0=D#, P=E
+        </p>
+
+        <h3 style="margin-bottom: 8px;">⚡ Navigation & Editing Keys:</h3>
+        <p style="margin-bottom: 12px; font-size: 14px; line-height: 1.4;">
+          <strong>SPACE:</strong> Toggle EDIT Mode / PLAY<br>
+          <strong>TAB:</strong> Switch Channel (1 → 2 → 3 → 4)<br>
+          <strong>UP / DOWN:</strong> Move Pattern Row<br>
+          <strong>LEFT / RIGHT:</strong> Move Cursor (Note, Sample, Effect, Param)<br>
+          <strong>DELETE / BACKSPACE:</strong> Erase note / effect at cursor<br>
+          <strong>0 - 9, A - F:</strong> Enter hex digits for Instrument & Effect commands
+        </p>
+
+        <h3 style="margin-bottom: 8px;">🎛️ Standard Effect Commands:</h3>
+        <p style="font-size: 13px; line-height: 1.4;">
+          <code>0xy</code> - Arpeggio<br>
+          <code>1xx</code> - Portamento Up (Slide pitch up)<br>
+          <code>2xx</code> - Portamento Down (Slide pitch down)<br>
+          <code>3xx</code> - Tone Portamento (Slide pitch to note)<br>
+          <code>4xy</code> - Vibrato (x=speed, y=depth)<br>
+          <code>5xy</code> - Tone Portamento + Volume Slide<br>
+          <code>6xy</code> - Vibrato + Volume Slide<br>
+          <code>7xy</code> - Tremolo<br>
+          <code>9xx</code> - Set Sample Offset (xx * 256 bytes)<br>
+          <code>Axy</code> - Volume Slide (x=up, y=down)<br>
+          <code>Bxx</code> - Position Jump (to song order pos xx)<br>
+          <code>Cxx</code> - Set Volume (00 to 40 hex = 0 to 64)<br>
+          <code>Dxx</code> - Pattern Break (jump to next pattern at row xx)<br>
+          <code>E0x</code> - Set Amiga LED Low-Pass Filter (0=On, 1=Off)<br>
+          <code>Fxx</code> - Set Speed (1-1F = ticks per row, 20-FF = BPM)
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden file input for sample loading -->
+  <input type="file" id="file-sample-input" accept=".raw,.iff,.wav" style="display: none;">
+
+  <!-- Main Application Script -->
+  <script type="module" src="src/ui/trackerUI.js"></script>
+</body>
+</html>

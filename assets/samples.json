@@ -1,0 +1,5802 @@
+[
+  {
+    "disk": "ST-01",
+    "name": "Alien",
+    "filename": "Alien.raw",
+    "path": "assets/samples/st-01/Alien.raw",
+    "length": 7800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Aligator",
+    "filename": "Aligator.raw",
+    "path": "assets/samples/st-01/Aligator.raw",
+    "length": 2700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "AnalogString",
+    "filename": "AnalogString.raw",
+    "path": "assets/samples/st-01/AnalogString.raw",
+    "length": 8800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Asia",
+    "filename": "Asia.raw",
+    "path": "assets/samples/st-01/Asia.raw",
+    "length": 8200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "BassDrum1",
+    "filename": "BassDrum1.raw",
+    "path": "assets/samples/st-01/BassDrum1.raw",
+    "length": 1100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "BassDrum2",
+    "filename": "BassDrum2.raw",
+    "path": "assets/samples/st-01/BassDrum2.raw",
+    "length": 3000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "BassDrum3",
+    "filename": "BassDrum3.raw",
+    "path": "assets/samples/st-01/BassDrum3.raw",
+    "length": 3400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "BassDrum4",
+    "filename": "BassDrum4.raw",
+    "path": "assets/samples/st-01/BassDrum4.raw",
+    "length": 3500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "BigBow",
+    "filename": "BigBow.raw",
+    "path": "assets/samples/st-01/BigBow.raw",
+    "length": 7800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Blast",
+    "filename": "Blast.raw",
+    "path": "assets/samples/st-01/Blast.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Blubzing",
+    "filename": "Blubzing.raw",
+    "path": "assets/samples/st-01/Blubzing.raw",
+    "length": 1300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Breath",
+    "filename": "Breath.raw",
+    "path": "assets/samples/st-01/Breath.raw",
+    "length": 3800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Call",
+    "filename": "Call.raw",
+    "path": "assets/samples/st-01/Call.raw",
+    "length": 8000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Celeste",
+    "filename": "Celeste.raw",
+    "path": "assets/samples/st-01/Celeste.raw",
+    "length": 8000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Chink",
+    "filename": "Chink.raw",
+    "path": "assets/samples/st-01/Chink.raw",
+    "length": 5900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Cinema",
+    "filename": "Cinema.raw",
+    "path": "assets/samples/st-01/Cinema.raw",
+    "length": 4500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Claps1",
+    "filename": "Claps1.raw",
+    "path": "assets/samples/st-01/Claps1.raw",
+    "length": 2300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Claps2",
+    "filename": "Claps2.raw",
+    "path": "assets/samples/st-01/Claps2.raw",
+    "length": 1400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Claves",
+    "filename": "Claves.raw",
+    "path": "assets/samples/st-01/Claves.raw",
+    "length": 3000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "CloseHiHat",
+    "filename": "CloseHiHat.raw",
+    "path": "assets/samples/st-01/CloseHiHat.raw",
+    "length": 1200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Conga",
+    "filename": "Conga.raw",
+    "path": "assets/samples/st-01/Conga.raw",
+    "length": 1600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "CowBell",
+    "filename": "CowBell.raw",
+    "path": "assets/samples/st-01/CowBell.raw",
+    "length": 1400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "DXBass",
+    "filename": "DXBass.raw",
+    "path": "assets/samples/st-01/DXBass.raw",
+    "length": 2700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Dangerous",
+    "filename": "Dangerous.raw",
+    "path": "assets/samples/st-01/Dangerous.raw",
+    "length": 7000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "DeepBass",
+    "filename": "DeepBass.raw",
+    "path": "assets/samples/st-01/DeepBass.raw",
+    "length": 8200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Detune",
+    "filename": "Detune.raw",
+    "path": "assets/samples/st-01/Detune.raw",
+    "length": 5700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "DigDug",
+    "filename": "DigDug.raw",
+    "path": "assets/samples/st-01/DigDug.raw",
+    "length": 3100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "DigiHarp",
+    "filename": "DigiHarp.raw",
+    "path": "assets/samples/st-01/DigiHarp.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "DreamBells",
+    "filename": "DreamBells.raw",
+    "path": "assets/samples/st-01/DreamBells.raw",
+    "length": 9200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "DxTom",
+    "filename": "DxTom.raw",
+    "path": "assets/samples/st-01/DxTom.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "EPiano",
+    "filename": "EPiano.raw",
+    "path": "assets/samples/st-01/EPiano.raw",
+    "length": 8000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "ElecTom",
+    "filename": "ElecTom.raw",
+    "path": "assets/samples/st-01/ElecTom.raw",
+    "length": 3000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "ExBells",
+    "filename": "ExBells.raw",
+    "path": "assets/samples/st-01/ExBells.raw",
+    "length": 3500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "FaeryTale",
+    "filename": "FaeryTale.raw",
+    "path": "assets/samples/st-01/FaeryTale.raw",
+    "length": 8900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "FilterBass",
+    "filename": "FilterBass.raw",
+    "path": "assets/samples/st-01/FilterBass.raw",
+    "length": 5900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "FunBass",
+    "filename": "FunBass.raw",
+    "path": "assets/samples/st-01/FunBass.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "FunkBass",
+    "filename": "FunkBass.raw",
+    "path": "assets/samples/st-01/FunkBass.raw",
+    "length": 5300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Gato",
+    "filename": "Gato.raw",
+    "path": "assets/samples/st-01/Gato.raw",
+    "length": 5000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Great",
+    "filename": "Great.raw",
+    "path": "assets/samples/st-01/Great.raw",
+    "length": 5000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "HallBrass",
+    "filename": "HallBrass.raw",
+    "path": "assets/samples/st-01/HallBrass.raw",
+    "length": 9400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Heaven",
+    "filename": "Heaven.raw",
+    "path": "assets/samples/st-01/Heaven.raw",
+    "length": 6600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "HeavySynth",
+    "filename": "HeavySynth.raw",
+    "path": "assets/samples/st-01/HeavySynth.raw",
+    "length": 9800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Heifer",
+    "filename": "Heifer.raw",
+    "path": "assets/samples/st-01/Heifer.raw",
+    "length": 2600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "HiHat1",
+    "filename": "HiHat1.raw",
+    "path": "assets/samples/st-01/HiHat1.raw",
+    "length": 1400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "HiHat2",
+    "filename": "HiHat2.raw",
+    "path": "assets/samples/st-01/HiHat2.raw",
+    "length": 2000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Hooman",
+    "filename": "Hooman.raw",
+    "path": "assets/samples/st-01/Hooman.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Horns",
+    "filename": "Horns.raw",
+    "path": "assets/samples/st-01/Horns.raw",
+    "length": 2500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "JahrMarkt1",
+    "filename": "JahrMarkt1.raw",
+    "path": "assets/samples/st-01/JahrMarkt1.raw",
+    "length": 9800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "JahrMarkt2",
+    "filename": "JahrMarkt2.raw",
+    "path": "assets/samples/st-01/JahrMarkt2.raw",
+    "length": 9800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Jetes",
+    "filename": "Jetes.raw",
+    "path": "assets/samples/st-01/Jetes.raw",
+    "length": 9600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Klickorgan",
+    "filename": "Klickorgan.raw",
+    "path": "assets/samples/st-01/Klickorgan.raw",
+    "length": 5700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "KorgBass",
+    "filename": "KorgBass.raw",
+    "path": "assets/samples/st-01/KorgBass.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "KorgBeau",
+    "filename": "KorgBeau.raw",
+    "path": "assets/samples/st-01/KorgBeau.raw",
+    "length": 7000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "KorgBow",
+    "filename": "KorgBow.raw",
+    "path": "assets/samples/st-01/KorgBow.raw",
+    "length": 5400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "KorgFilter",
+    "filename": "KorgFilter.raw",
+    "path": "assets/samples/st-01/KorgFilter.raw",
+    "length": 3400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "KorgString",
+    "filename": "KorgString.raw",
+    "path": "assets/samples/st-01/KorgString.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Koto",
+    "filename": "Koto.raw",
+    "path": "assets/samples/st-01/Koto.raw",
+    "length": 7100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Leader",
+    "filename": "Leader.raw",
+    "path": "assets/samples/st-01/Leader.raw",
+    "length": 3400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Licks",
+    "filename": "Licks.raw",
+    "path": "assets/samples/st-01/Licks.raw",
+    "length": 6200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Magic",
+    "filename": "Magic.raw",
+    "path": "assets/samples/st-01/Magic.raw",
+    "length": 8900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Marimba",
+    "filename": "Marimba.raw",
+    "path": "assets/samples/st-01/Marimba.raw",
+    "length": 8000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Mechanic1",
+    "filename": "Mechanic1.raw",
+    "path": "assets/samples/st-01/Mechanic1.raw",
+    "length": 7500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Mechanic2",
+    "filename": "Mechanic2.raw",
+    "path": "assets/samples/st-01/Mechanic2.raw",
+    "length": 9700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "MetalKeys",
+    "filename": "MetalKeys.raw",
+    "path": "assets/samples/st-01/MetalKeys.raw",
+    "length": 9400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "MonoBass",
+    "filename": "MonoBass.raw",
+    "path": "assets/samples/st-01/MonoBass.raw",
+    "length": 6600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "MonsterBass",
+    "filename": "MonsterBass.raw",
+    "path": "assets/samples/st-01/MonsterBass.raw",
+    "length": 9000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "MuteClav",
+    "filename": "MuteClav.raw",
+    "path": "assets/samples/st-01/MuteClav.raw",
+    "length": 5100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Nice",
+    "filename": "Nice.raw",
+    "path": "assets/samples/st-01/Nice.raw",
+    "length": 6600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "NightMare",
+    "filename": "NightMare.raw",
+    "path": "assets/samples/st-01/NightMare.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "NoteMan",
+    "filename": "NoteMan.raw",
+    "path": "assets/samples/st-01/NoteMan.raw",
+    "length": 7000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Organ",
+    "filename": "Organ.raw",
+    "path": "assets/samples/st-01/Organ.raw",
+    "length": 6400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Outlaw",
+    "filename": "Outlaw.raw",
+    "path": "assets/samples/st-01/Outlaw.raw",
+    "length": 8400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "PanFlute",
+    "filename": "PanFlute.raw",
+    "path": "assets/samples/st-01/PanFlute.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Perco",
+    "filename": "Perco.raw",
+    "path": "assets/samples/st-01/Perco.raw",
+    "length": 4500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "PingBells",
+    "filename": "PingBells.raw",
+    "path": "assets/samples/st-01/PingBells.raw",
+    "length": 5400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Pizza",
+    "filename": "Pizza.raw",
+    "path": "assets/samples/st-01/Pizza.raw",
+    "length": 9400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "PolySynth",
+    "filename": "PolySynth.raw",
+    "path": "assets/samples/st-01/PolySynth.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "PopBass",
+    "filename": "PopBass.raw",
+    "path": "assets/samples/st-01/PopBass.raw",
+    "length": 2700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "PopSnare1",
+    "filename": "PopSnare1.raw",
+    "path": "assets/samples/st-01/PopSnare1.raw",
+    "length": 2000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "PopSnare2",
+    "filename": "PopSnare2.raw",
+    "path": "assets/samples/st-01/PopSnare2.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "PopSnare3",
+    "filename": "PopSnare3.raw",
+    "path": "assets/samples/st-01/PopSnare3.raw",
+    "length": 2700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Pulse",
+    "filename": "Pulse.raw",
+    "path": "assets/samples/st-01/Pulse.raw",
+    "length": 6400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "RichString",
+    "filename": "RichString.raw",
+    "path": "assets/samples/st-01/RichString.raw",
+    "length": 6900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "RingPiano",
+    "filename": "RingPiano.raw",
+    "path": "assets/samples/st-01/RingPiano.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "RoomBrass",
+    "filename": "RoomBrass.raw",
+    "path": "assets/samples/st-01/RoomBrass.raw",
+    "length": 4600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "RubberBass",
+    "filename": "RubberBass.raw",
+    "path": "assets/samples/st-01/RubberBass.raw",
+    "length": 9000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Shaker",
+    "filename": "Shaker.raw",
+    "path": "assets/samples/st-01/Shaker.raw",
+    "length": 2300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Shamus",
+    "filename": "Shamus.raw",
+    "path": "assets/samples/st-01/Shamus.raw",
+    "length": 9000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SineCZ",
+    "filename": "SineCZ.raw",
+    "path": "assets/samples/st-01/SineCZ.raw",
+    "length": 3900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SixTease",
+    "filename": "SixTease.raw",
+    "path": "assets/samples/st-01/SixTease.raw",
+    "length": 8400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SlapBass",
+    "filename": "SlapBass.raw",
+    "path": "assets/samples/st-01/SlapBass.raw",
+    "length": 4900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Smash1",
+    "filename": "Smash1.raw",
+    "path": "assets/samples/st-01/Smash1.raw",
+    "length": 3500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Smash2",
+    "filename": "Smash2.raw",
+    "path": "assets/samples/st-01/Smash2.raw",
+    "length": 4400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Snare1",
+    "filename": "Snare1.raw",
+    "path": "assets/samples/st-01/Snare1.raw",
+    "length": 2000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Snare2",
+    "filename": "Snare2.raw",
+    "path": "assets/samples/st-01/Snare2.raw",
+    "length": 1900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Snare3",
+    "filename": "Snare3.raw",
+    "path": "assets/samples/st-01/Snare3.raw",
+    "length": 3800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Snare4",
+    "filename": "Snare4.raw",
+    "path": "assets/samples/st-01/Snare4.raw",
+    "length": 2000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Snare5",
+    "filename": "Snare5.raw",
+    "path": "assets/samples/st-01/Snare5.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SoftBass",
+    "filename": "SoftBass.raw",
+    "path": "assets/samples/st-01/SoftBass.raw",
+    "length": 4900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Soundtrack",
+    "filename": "Soundtrack.raw",
+    "path": "assets/samples/st-01/Soundtrack.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Squares",
+    "filename": "Squares.raw",
+    "path": "assets/samples/st-01/Squares.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Stabs",
+    "filename": "Stabs.raw",
+    "path": "assets/samples/st-01/Stabs.raw",
+    "length": 7400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Steinway",
+    "filename": "Steinway.raw",
+    "path": "assets/samples/st-01/Steinway.raw",
+    "length": 6900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strange",
+    "filename": "Strange.raw",
+    "path": "assets/samples/st-01/Strange.raw",
+    "length": 7000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strings1",
+    "filename": "Strings1.raw",
+    "path": "assets/samples/st-01/Strings1.raw",
+    "length": 8900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strings2",
+    "filename": "Strings2.raw",
+    "path": "assets/samples/st-01/Strings2.raw",
+    "length": 9700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strings3",
+    "filename": "Strings3.raw",
+    "path": "assets/samples/st-01/Strings3.raw",
+    "length": 8500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strings4",
+    "filename": "Strings4.raw",
+    "path": "assets/samples/st-01/Strings4.raw",
+    "length": 9700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strings5",
+    "filename": "Strings5.raw",
+    "path": "assets/samples/st-01/Strings5.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strings7",
+    "filename": "Strings7.raw",
+    "path": "assets/samples/st-01/Strings7.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Strings8",
+    "filename": "Strings8.raw",
+    "path": "assets/samples/st-01/Strings8.raw",
+    "length": 8100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Sweep",
+    "filename": "Sweep.raw",
+    "path": "assets/samples/st-01/Sweep.raw",
+    "length": 7300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SynBrass",
+    "filename": "SynBrass.raw",
+    "path": "assets/samples/st-01/SynBrass.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SynClaves",
+    "filename": "SynClaves.raw",
+    "path": "assets/samples/st-01/SynClaves.raw",
+    "length": 1000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SynthPiano",
+    "filename": "SynthPiano.raw",
+    "path": "assets/samples/st-01/SynthPiano.raw",
+    "length": 5500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "SyntheBass",
+    "filename": "SyntheBass.raw",
+    "path": "assets/samples/st-01/SyntheBass.raw",
+    "length": 7900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "TechBass",
+    "filename": "TechBass.raw",
+    "path": "assets/samples/st-01/TechBass.raw",
+    "length": 5100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "TheEgg",
+    "filename": "TheEgg.raw",
+    "path": "assets/samples/st-01/TheEgg.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "TineWave",
+    "filename": "TineWave.raw",
+    "path": "assets/samples/st-01/TineWave.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Touch",
+    "filename": "Touch.raw",
+    "path": "assets/samples/st-01/Touch.raw",
+    "length": 9200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "TuneBass",
+    "filename": "TuneBass.raw",
+    "path": "assets/samples/st-01/TuneBass.raw",
+    "length": 4800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "Voices",
+    "filename": "Voices.raw",
+    "path": "assets/samples/st-01/Voices.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "WabberString",
+    "filename": "WabberString.raw",
+    "path": "assets/samples/st-01/WabberString.raw",
+    "length": 3900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "WoodBlock",
+    "filename": "WoodBlock.raw",
+    "path": "assets/samples/st-01/WoodBlock.raw",
+    "length": 1200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "WowBass",
+    "filename": "WowBass.raw",
+    "path": "assets/samples/st-01/WowBass.raw",
+    "length": 5000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-01",
+    "name": "strings6",
+    "filename": "strings6.raw",
+    "path": "assets/samples/st-01/strings6.raw",
+    "length": 9898,
+    "sampleRate": 16726,
+    "loopStart": 1576,
+    "loopLength": 7912
+  },
+  {
+    "disk": "ST-02",
+    "name": "AccGit",
+    "filename": "AccGit.raw",
+    "path": "assets/samples/st-02/AccGit.raw",
+    "length": 6800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "AcoPiano",
+    "filename": "AcoPiano.raw",
+    "path": "assets/samples/st-02/AcoPiano.raw",
+    "length": 7900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "AhhVox",
+    "filename": "AhhVox.raw",
+    "path": "assets/samples/st-02/AhhVox.raw",
+    "length": 8700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Alcom",
+    "filename": "Alcom.raw",
+    "path": "assets/samples/st-02/Alcom.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Aloog",
+    "filename": "Aloog.raw",
+    "path": "assets/samples/st-02/Aloog.raw",
+    "length": 5700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Balance",
+    "filename": "Balance.raw",
+    "path": "assets/samples/st-02/Balance.raw",
+    "length": 7400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "BassDrum5",
+    "filename": "BassDrum5.raw",
+    "path": "assets/samples/st-02/BassDrum5.raw",
+    "length": 3500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Blower",
+    "filename": "Blower.raw",
+    "path": "assets/samples/st-02/Blower.raw",
+    "length": 9100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Bouncy",
+    "filename": "Bouncy.raw",
+    "path": "assets/samples/st-02/Bouncy.raw",
+    "length": 3700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Bratz",
+    "filename": "Bratz.raw",
+    "path": "assets/samples/st-02/Bratz.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Brian",
+    "filename": "Brian.raw",
+    "path": "assets/samples/st-02/Brian.raw",
+    "length": 9100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Bright",
+    "filename": "Bright.raw",
+    "path": "assets/samples/st-02/Bright.raw",
+    "length": 7100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Bubble",
+    "filename": "Bubble.raw",
+    "path": "assets/samples/st-02/Bubble.raw",
+    "length": 6400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "China",
+    "filename": "China.raw",
+    "path": "assets/samples/st-02/China.raw",
+    "length": 6700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Cliop",
+    "filename": "Cliop.raw",
+    "path": "assets/samples/st-02/Cliop.raw",
+    "length": 7200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "CordPiano",
+    "filename": "CordPiano.raw",
+    "path": "assets/samples/st-02/CordPiano.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Cowbell2",
+    "filename": "Cowbell2.raw",
+    "path": "assets/samples/st-02/Cowbell2.raw",
+    "length": 1500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Cymbal1",
+    "filename": "Cymbal1.raw",
+    "path": "assets/samples/st-02/Cymbal1.raw",
+    "length": 5200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Cymbal2",
+    "filename": "Cymbal2.raw",
+    "path": "assets/samples/st-02/Cymbal2.raw",
+    "length": 3300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "DigiPop",
+    "filename": "DigiPop.raw",
+    "path": "assets/samples/st-02/DigiPop.raw",
+    "length": 6700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "DumpfBass",
+    "filename": "DumpfBass.raw",
+    "path": "assets/samples/st-02/DumpfBass.raw",
+    "length": 6400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "ElecGuitar",
+    "filename": "ElecGuitar.raw",
+    "path": "assets/samples/st-02/ElecGuitar.raw",
+    "length": 6700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "EloPin",
+    "filename": "EloPin.raw",
+    "path": "assets/samples/st-02/EloPin.raw",
+    "length": 5300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Friday",
+    "filename": "Friday.raw",
+    "path": "assets/samples/st-02/Friday.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "GlassMute",
+    "filename": "GlassMute.raw",
+    "path": "assets/samples/st-02/GlassMute.raw",
+    "length": 6900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Glockenspiel",
+    "filename": "Glockenspiel.raw",
+    "path": "assets/samples/st-02/Glockenspiel.raw",
+    "length": 7600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Growl",
+    "filename": "Growl.raw",
+    "path": "assets/samples/st-02/Growl.raw",
+    "length": 5500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HammerBass",
+    "filename": "HammerBass.raw",
+    "path": "assets/samples/st-02/HammerBass.raw",
+    "length": 7400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Hapsi",
+    "filename": "Hapsi.raw",
+    "path": "assets/samples/st-02/Hapsi.raw",
+    "length": 6700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HiHat3",
+    "filename": "HiHat3.raw",
+    "path": "assets/samples/st-02/HiHat3.raw",
+    "length": 1800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HiHat4",
+    "filename": "HiHat4.raw",
+    "path": "assets/samples/st-02/HiHat4.raw",
+    "length": 4100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HighVibes",
+    "filename": "HighVibes.raw",
+    "path": "assets/samples/st-02/HighVibes.raw",
+    "length": 7600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HitBass",
+    "filename": "HitBass.raw",
+    "path": "assets/samples/st-02/HitBass.raw",
+    "length": 7500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HitMe1",
+    "filename": "HitMe1.raw",
+    "path": "assets/samples/st-02/HitMe1.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HitMe2",
+    "filename": "HitMe2.raw",
+    "path": "assets/samples/st-02/HitMe2.raw",
+    "length": 5200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "HosBass",
+    "filename": "HosBass.raw",
+    "path": "assets/samples/st-02/HosBass.raw",
+    "length": 6000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "IceRain",
+    "filename": "IceRain.raw",
+    "path": "assets/samples/st-02/IceRain.raw",
+    "length": 5400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "JamJam",
+    "filename": "JamJam.raw",
+    "path": "assets/samples/st-02/JamJam.raw",
+    "length": 6600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Licks2",
+    "filename": "Licks2.raw",
+    "path": "assets/samples/st-02/Licks2.raw",
+    "length": 5000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "LongSlap",
+    "filename": "LongSlap.raw",
+    "path": "assets/samples/st-02/LongSlap.raw",
+    "length": 8100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "MilBass",
+    "filename": "MilBass.raw",
+    "path": "assets/samples/st-02/MilBass.raw",
+    "length": 6600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "MiniMoog",
+    "filename": "MiniMoog.raw",
+    "path": "assets/samples/st-02/MiniMoog.raw",
+    "length": 6100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Monkey",
+    "filename": "Monkey.raw",
+    "path": "assets/samples/st-02/Monkey.raw",
+    "length": 5200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Paper",
+    "filename": "Paper.raw",
+    "path": "assets/samples/st-02/Paper.raw",
+    "length": 5200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Peck",
+    "filename": "Peck.raw",
+    "path": "assets/samples/st-02/Peck.raw",
+    "length": 5800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Perc-Agogo",
+    "filename": "Perc-Agogo.raw",
+    "path": "assets/samples/st-02/Perc-Agogo.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Perc-Bongo",
+    "filename": "Perc-Bongo.raw",
+    "path": "assets/samples/st-02/Perc-Bongo.raw",
+    "length": 3400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Perc-HandDrum",
+    "filename": "Perc-HandDrum.raw",
+    "path": "assets/samples/st-02/Perc-HandDrum.raw",
+    "length": 3700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Perc-Taiko",
+    "filename": "Perc-Taiko.raw",
+    "path": "assets/samples/st-02/Perc-Taiko.raw",
+    "length": 3900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Perc-Timbale",
+    "filename": "Perc-Timbale.raw",
+    "path": "assets/samples/st-02/Perc-Timbale.raw",
+    "length": 2900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Perc-Timpani",
+    "filename": "Perc-Timpani.raw",
+    "path": "assets/samples/st-02/Perc-Timpani.raw",
+    "length": 3000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "PinVoice",
+    "filename": "PinVoice.raw",
+    "path": "assets/samples/st-02/PinVoice.raw",
+    "length": 8000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "PitchBrass",
+    "filename": "PitchBrass.raw",
+    "path": "assets/samples/st-02/PitchBrass.raw",
+    "length": 6700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Pizza2",
+    "filename": "Pizza2.raw",
+    "path": "assets/samples/st-02/Pizza2.raw",
+    "length": 4900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Poison",
+    "filename": "Poison.raw",
+    "path": "assets/samples/st-02/Poison.raw",
+    "length": 5600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "RealKoto1",
+    "filename": "RealKoto1.raw",
+    "path": "assets/samples/st-02/RealKoto1.raw",
+    "length": 7500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "RealKoto2",
+    "filename": "RealKoto2.raw",
+    "path": "assets/samples/st-02/RealKoto2.raw",
+    "length": 7700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Reflex",
+    "filename": "Reflex.raw",
+    "path": "assets/samples/st-02/Reflex.raw",
+    "length": 6200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Reverb2",
+    "filename": "Reverb2.raw",
+    "path": "assets/samples/st-02/Reverb2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Ringtone",
+    "filename": "Ringtone.raw",
+    "path": "assets/samples/st-02/Ringtone.raw",
+    "length": 8000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SawJump",
+    "filename": "SawJump.raw",
+    "path": "assets/samples/st-02/SawJump.raw",
+    "length": 5900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Sequencer",
+    "filename": "Sequencer.raw",
+    "path": "assets/samples/st-02/Sequencer.raw",
+    "length": 5400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Sinbad",
+    "filename": "Sinbad.raw",
+    "path": "assets/samples/st-02/Sinbad.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SingerBell",
+    "filename": "SingerBell.raw",
+    "path": "assets/samples/st-02/SingerBell.raw",
+    "length": 6900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Siren",
+    "filename": "Siren.raw",
+    "path": "assets/samples/st-02/Siren.raw",
+    "length": 8500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SmartBrass",
+    "filename": "SmartBrass.raw",
+    "path": "assets/samples/st-02/SmartBrass.raw",
+    "length": 7800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Snare6",
+    "filename": "Snare6.raw",
+    "path": "assets/samples/st-02/Snare6.raw",
+    "length": 2700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Snare7",
+    "filename": "Snare7.raw",
+    "path": "assets/samples/st-02/Snare7.raw",
+    "length": 3900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Snare8",
+    "filename": "Snare8.raw",
+    "path": "assets/samples/st-02/Snare8.raw",
+    "length": 3000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Snare9",
+    "filename": "Snare9.raw",
+    "path": "assets/samples/st-02/Snare9.raw",
+    "length": 3000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SoloBass",
+    "filename": "SoloBass.raw",
+    "path": "assets/samples/st-02/SoloBass.raw",
+    "length": 6200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SpeOwl",
+    "filename": "SpeOwl.raw",
+    "path": "assets/samples/st-02/SpeOwl.raw",
+    "length": 8500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Spoils",
+    "filename": "Spoils.raw",
+    "path": "assets/samples/st-02/Spoils.raw",
+    "length": 4500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SqBrass",
+    "filename": "SqBrass.raw",
+    "path": "assets/samples/st-02/SqBrass.raw",
+    "length": 7400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Squint",
+    "filename": "Squint.raw",
+    "path": "assets/samples/st-02/Squint.raw",
+    "length": 5900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Starpeace",
+    "filename": "Starpeace.raw",
+    "path": "assets/samples/st-02/Starpeace.raw",
+    "length": 8300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Stars",
+    "filename": "Stars.raw",
+    "path": "assets/samples/st-02/Stars.raw",
+    "length": 5300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SynBuz",
+    "filename": "SynBuz.raw",
+    "path": "assets/samples/st-02/SynBuz.raw",
+    "length": 3700,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "SynPia",
+    "filename": "SynPia.raw",
+    "path": "assets/samples/st-02/SynPia.raw",
+    "length": 5400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Take",
+    "filename": "Take.raw",
+    "path": "assets/samples/st-02/Take.raw",
+    "length": 6800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Tallic",
+    "filename": "Tallic.raw",
+    "path": "assets/samples/st-02/Tallic.raw",
+    "length": 7000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "TeaPiano",
+    "filename": "TeaPiano.raw",
+    "path": "assets/samples/st-02/TeaPiano.raw",
+    "length": 7600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Telephone",
+    "filename": "Telephone.raw",
+    "path": "assets/samples/st-02/Telephone.raw",
+    "length": 5500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Trio",
+    "filename": "Trio.raw",
+    "path": "assets/samples/st-02/Trio.raw",
+    "length": 3500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Tubes",
+    "filename": "Tubes.raw",
+    "path": "assets/samples/st-02/Tubes.raw",
+    "length": 7000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "WarmBells",
+    "filename": "WarmBells.raw",
+    "path": "assets/samples/st-02/WarmBells.raw",
+    "length": 7900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "Warmth",
+    "filename": "Warmth.raw",
+    "path": "assets/samples/st-02/Warmth.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "YaskMe",
+    "filename": "YaskMe.raw",
+    "path": "assets/samples/st-02/YaskMe.raw",
+    "length": 7500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "accordion",
+    "filename": "accordion.raw",
+    "path": "assets/samples/st-02/accordion.raw",
+    "length": 5100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "aeh",
+    "filename": "aeh.raw",
+    "path": "assets/samples/st-02/aeh.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "baba",
+    "filename": "baba.raw",
+    "path": "assets/samples/st-02/baba.raw",
+    "length": 3950,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "bassdrum8",
+    "filename": "bassdrum8.raw",
+    "path": "assets/samples/st-02/bassdrum8.raw",
+    "length": 3000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "break",
+    "filename": "break.raw",
+    "path": "assets/samples/st-02/break.raw",
+    "length": 4670,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "fatbrass",
+    "filename": "fatbrass.raw",
+    "path": "assets/samples/st-02/fatbrass.raw",
+    "length": 5098,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "guitar1",
+    "filename": "guitar1.raw",
+    "path": "assets/samples/st-02/guitar1.raw",
+    "length": 6430,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 6430
+  },
+  {
+    "disk": "ST-02",
+    "name": "ha",
+    "filename": "ha.raw",
+    "path": "assets/samples/st-02/ha.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "he",
+    "filename": "he.raw",
+    "path": "assets/samples/st-02/he.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "importdev",
+    "filename": "importdev.raw",
+    "path": "assets/samples/st-02/importdev.raw",
+    "length": 7288,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "k",
+    "filename": "k.raw",
+    "path": "assets/samples/st-02/k.raw",
+    "length": 5970,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "kermie1",
+    "filename": "kermie1.raw",
+    "path": "assets/samples/st-02/kermie1.raw",
+    "length": 8780,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "kermie2",
+    "filename": "kermie2.raw",
+    "path": "assets/samples/st-02/kermie2.raw",
+    "length": 7010,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "kermie3",
+    "filename": "kermie3.raw",
+    "path": "assets/samples/st-02/kermie3.raw",
+    "length": 9530,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "kermie4",
+    "filename": "kermie4.raw",
+    "path": "assets/samples/st-02/kermie4.raw",
+    "length": 3630,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "kermie5",
+    "filename": "kermie5.raw",
+    "path": "assets/samples/st-02/kermie5.raw",
+    "length": 9790,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "kermie6",
+    "filename": "kermie6.raw",
+    "path": "assets/samples/st-02/kermie6.raw",
+    "length": 9750,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "kermie7",
+    "filename": "kermie7.raw",
+    "path": "assets/samples/st-02/kermie7.raw",
+    "length": 8170,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "linnkick",
+    "filename": "linnkick.raw",
+    "path": "assets/samples/st-02/linnkick.raw",
+    "length": 538,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "master",
+    "filename": "master.raw",
+    "path": "assets/samples/st-02/master.raw",
+    "length": 6250,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "o",
+    "filename": "o.raw",
+    "path": "assets/samples/st-02/o.raw",
+    "length": 4640,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "ok",
+    "filename": "ok.raw",
+    "path": "assets/samples/st-02/ok.raw",
+    "length": 6270,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "perc-drytom",
+    "filename": "perc-drytom.raw",
+    "path": "assets/samples/st-02/perc-drytom.raw",
+    "length": 5200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "ridecymbal",
+    "filename": "ridecymbal.raw",
+    "path": "assets/samples/st-02/ridecymbal.raw",
+    "length": 7342,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "s",
+    "filename": "s.raw",
+    "path": "assets/samples/st-02/s.raw",
+    "length": 7078,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "servant",
+    "filename": "servant.raw",
+    "path": "assets/samples/st-02/servant.raw",
+    "length": 3170,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "slapbass2",
+    "filename": "slapbass2.raw",
+    "path": "assets/samples/st-02/slapbass2.raw",
+    "length": 9800,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "snare10",
+    "filename": "snare10.raw",
+    "path": "assets/samples/st-02/snare10.raw",
+    "length": 4520,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "snx.drum2",
+    "filename": "snx.drum2.raw",
+    "path": "assets/samples/st-02/snx.drum2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "snx.drum3",
+    "filename": "snx.drum3.raw",
+    "path": "assets/samples/st-02/snx.drum3.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "stoehn",
+    "filename": "stoehn.raw",
+    "path": "assets/samples/st-02/stoehn.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "stringsc",
+    "filename": "stringsc.raw",
+    "path": "assets/samples/st-02/stringsc.raw",
+    "length": 6614,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-02",
+    "name": "swoop",
+    "filename": "swoop.raw",
+    "path": "assets/samples/st-02/swoop.raw",
+    "length": 9860,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Artguitar",
+    "filename": "Artguitar.raw",
+    "path": "assets/samples/st-03/Artguitar.raw",
+    "length": 4664,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Beats",
+    "filename": "Beats.raw",
+    "path": "assets/samples/st-03/Beats.raw",
+    "length": 9174,
+    "sampleRate": 20109,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Bomcha",
+    "filename": "Bomcha.raw",
+    "path": "assets/samples/st-03/Bomcha.raw",
+    "length": 8784,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Bongomongo",
+    "filename": "Bongomongo.raw",
+    "path": "assets/samples/st-03/Bongomongo.raw",
+    "length": 7320,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Depeche",
+    "filename": "Depeche.raw",
+    "path": "assets/samples/st-03/Depeche.raw",
+    "length": 1470,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Depeche1",
+    "filename": "Depeche1.raw",
+    "path": "assets/samples/st-03/Depeche1.raw",
+    "length": 9502,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Deutchmark",
+    "filename": "Deutchmark.raw",
+    "path": "assets/samples/st-03/Deutchmark.raw",
+    "length": 6720,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Dripping",
+    "filename": "Dripping.raw",
+    "path": "assets/samples/st-03/Dripping.raw",
+    "length": 2082,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Drumpingeling2",
+    "filename": "Drumpingeling2.raw",
+    "path": "assets/samples/st-03/Drumpingeling2.raw",
+    "length": 3996,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Elguitar",
+    "filename": "Elguitar.raw",
+    "path": "assets/samples/st-03/Elguitar.raw",
+    "length": 5440,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Expressbass",
+    "filename": "Expressbass.raw",
+    "path": "assets/samples/st-03/Expressbass.raw",
+    "length": 1498,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Expressclong",
+    "filename": "Expressclong.raw",
+    "path": "assets/samples/st-03/Expressclong.raw",
+    "length": 3686,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Gunshot",
+    "filename": "Gunshot.raw",
+    "path": "assets/samples/st-03/Gunshot.raw",
+    "length": 10192,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Hearthat",
+    "filename": "Hearthat.raw",
+    "path": "assets/samples/st-03/Hearthat.raw",
+    "length": 1482,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Heee",
+    "filename": "Heee.raw",
+    "path": "assets/samples/st-03/Heee.raw",
+    "length": 9990,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Holysynth2",
+    "filename": "Holysynth2.raw",
+    "path": "assets/samples/st-03/Holysynth2.raw",
+    "length": 5704,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "ILOVEYOU",
+    "filename": "ILOVEYOU.raw",
+    "path": "assets/samples/st-03/ILOVEYOU.raw",
+    "length": 6988,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Jarreclaps",
+    "filename": "Jarreclaps.raw",
+    "path": "assets/samples/st-03/Jarreclaps.raw",
+    "length": 4708,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Jarresynth",
+    "filename": "Jarresynth.raw",
+    "path": "assets/samples/st-03/Jarresynth.raw",
+    "length": 1964,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Jarresynth2",
+    "filename": "Jarresynth2.raw",
+    "path": "assets/samples/st-03/Jarresynth2.raw",
+    "length": 1498,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Kraftcall1",
+    "filename": "Kraftcall1.raw",
+    "path": "assets/samples/st-03/Kraftcall1.raw",
+    "length": 1658,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Kraftcall2",
+    "filename": "Kraftcall2.raw",
+    "path": "assets/samples/st-03/Kraftcall2.raw",
+    "length": 9934,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Kraftcough",
+    "filename": "Kraftcough.raw",
+    "path": "assets/samples/st-03/Kraftcough.raw",
+    "length": 7688,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Kraftsynth",
+    "filename": "Kraftsynth.raw",
+    "path": "assets/samples/st-03/Kraftsynth.raw",
+    "length": 2550,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Kraftsynth2",
+    "filename": "Kraftsynth2.raw",
+    "path": "assets/samples/st-03/Kraftsynth2.raw",
+    "length": 9416,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Kraftwood",
+    "filename": "Kraftwood.raw",
+    "path": "assets/samples/st-03/Kraftwood.raw",
+    "length": 958,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Newdrum",
+    "filename": "Newdrum.raw",
+    "path": "assets/samples/st-03/Newdrum.raw",
+    "length": 4046,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Noisy",
+    "filename": "Noisy.raw",
+    "path": "assets/samples/st-03/Noisy.raw",
+    "length": 3760,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Phonie",
+    "filename": "Phonie.raw",
+    "path": "assets/samples/st-03/Phonie.raw",
+    "length": 9730,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Push",
+    "filename": "Push.raw",
+    "path": "assets/samples/st-03/Push.raw",
+    "length": 5650,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Pushit",
+    "filename": "Pushit.raw",
+    "path": "assets/samples/st-03/Pushit.raw",
+    "length": 6176,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Pushitahh",
+    "filename": "Pushitahh.raw",
+    "path": "assets/samples/st-03/Pushitahh.raw",
+    "length": 6218,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Pushitbell",
+    "filename": "Pushitbell.raw",
+    "path": "assets/samples/st-03/Pushitbell.raw",
+    "length": 3034,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Pushitoo",
+    "filename": "Pushitoo.raw",
+    "path": "assets/samples/st-03/Pushitoo.raw",
+    "length": 5480,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Pushitsynth1",
+    "filename": "Pushitsynth1.raw",
+    "path": "assets/samples/st-03/Pushitsynth1.raw",
+    "length": 5784,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Pushittalk1.2",
+    "filename": "Pushittalk1.2.raw",
+    "path": "assets/samples/st-03/Pushittalk1.2.raw",
+    "length": 6058,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Pushitwood",
+    "filename": "Pushitwood.raw",
+    "path": "assets/samples/st-03/Pushitwood.raw",
+    "length": 1886,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Tick",
+    "filename": "Tick.raw",
+    "path": "assets/samples/st-03/Tick.raw",
+    "length": 2640,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Woodhat",
+    "filename": "Woodhat.raw",
+    "path": "assets/samples/st-03/Woodhat.raw",
+    "length": 984,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Yellobass",
+    "filename": "Yellobass.raw",
+    "path": "assets/samples/st-03/Yellobass.raw",
+    "length": 1572,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Yellobass2",
+    "filename": "Yellobass2.raw",
+    "path": "assets/samples/st-03/Yellobass2.raw",
+    "length": 1110,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Yellobassow",
+    "filename": "Yellobassow.raw",
+    "path": "assets/samples/st-03/Yellobassow.raw",
+    "length": 2704,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Yellobell",
+    "filename": "Yellobell.raw",
+    "path": "assets/samples/st-03/Yellobell.raw",
+    "length": 10006,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Yelloguitar",
+    "filename": "Yelloguitar.raw",
+    "path": "assets/samples/st-03/Yelloguitar.raw",
+    "length": 5050,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Yellosound",
+    "filename": "Yellosound.raw",
+    "path": "assets/samples/st-03/Yellosound.raw",
+    "length": 7260,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "Yellosound3",
+    "filename": "Yellosound3.raw",
+    "path": "assets/samples/st-03/Yellosound3.raw",
+    "length": 6346,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "ache",
+    "filename": "ache.raw",
+    "path": "assets/samples/st-03/ache.raw",
+    "length": 9996,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "airsynth",
+    "filename": "airsynth.raw",
+    "path": "assets/samples/st-03/airsynth.raw",
+    "length": 3322,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "artbell",
+    "filename": "artbell.raw",
+    "path": "assets/samples/st-03/artbell.raw",
+    "length": 3992,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "baybe",
+    "filename": "baybe.raw",
+    "path": "assets/samples/st-03/baybe.raw",
+    "length": 9018,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "blast",
+    "filename": "blast.raw",
+    "path": "assets/samples/st-03/blast.raw",
+    "length": 5070,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "boing",
+    "filename": "boing.raw",
+    "path": "assets/samples/st-03/boing.raw",
+    "length": 4262,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "bounce",
+    "filename": "bounce.raw",
+    "path": "assets/samples/st-03/bounce.raw",
+    "length": 1224,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "brainache",
+    "filename": "brainache.raw",
+    "path": "assets/samples/st-03/brainache.raw",
+    "length": 10006,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "chewchew",
+    "filename": "chewchew.raw",
+    "path": "assets/samples/st-03/chewchew.raw",
+    "length": 2946,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "choir",
+    "filename": "choir.raw",
+    "path": "assets/samples/st-03/choir.raw",
+    "length": 9476,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "chopper",
+    "filename": "chopper.raw",
+    "path": "assets/samples/st-03/chopper.raw",
+    "length": 10018,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "churchbell",
+    "filename": "churchbell.raw",
+    "path": "assets/samples/st-03/churchbell.raw",
+    "length": 9970,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "cordstring",
+    "filename": "cordstring.raw",
+    "path": "assets/samples/st-03/cordstring.raw",
+    "length": 5383,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "cordstring2",
+    "filename": "cordstring2.raw",
+    "path": "assets/samples/st-03/cordstring2.raw",
+    "length": 4630,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "depeche2",
+    "filename": "depeche2.raw",
+    "path": "assets/samples/st-03/depeche2.raw",
+    "length": 4534,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "depechewow",
+    "filename": "depechewow.raw",
+    "path": "assets/samples/st-03/depechewow.raw",
+    "length": 4534,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "ding_",
+    "filename": "ding_.raw",
+    "path": "assets/samples/st-03/ding_.raw",
+    "length": 7200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "dingbell",
+    "filename": "dingbell.raw",
+    "path": "assets/samples/st-03/dingbell.raw",
+    "length": 6600,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "doo",
+    "filename": "doo.raw",
+    "path": "assets/samples/st-03/doo.raw",
+    "length": 5998,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "eeee",
+    "filename": "eeee.raw",
+    "path": "assets/samples/st-03/eeee.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "eye",
+    "filename": "eye.raw",
+    "path": "assets/samples/st-03/eye.raw",
+    "length": 2148,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "fade",
+    "filename": "fade.raw",
+    "path": "assets/samples/st-03/fade.raw",
+    "length": 9996,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "fanfare",
+    "filename": "fanfare.raw",
+    "path": "assets/samples/st-03/fanfare.raw",
+    "length": 7560,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "francebass",
+    "filename": "francebass.raw",
+    "path": "assets/samples/st-03/francebass.raw",
+    "length": 2766,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "hardsynth",
+    "filename": "hardsynth.raw",
+    "path": "assets/samples/st-03/hardsynth.raw",
+    "length": 12767,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "heart",
+    "filename": "heart.raw",
+    "path": "assets/samples/st-03/heart.raw",
+    "length": 6915,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "heartbounce",
+    "filename": "heartbounce.raw",
+    "path": "assets/samples/st-03/heartbounce.raw",
+    "length": 9996,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "hej",
+    "filename": "hej.raw",
+    "path": "assets/samples/st-03/hej.raw",
+    "length": 6246,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "holysynth",
+    "filename": "holysynth.raw",
+    "path": "assets/samples/st-03/holysynth.raw",
+    "length": 3228,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "imene1",
+    "filename": "imene1.raw",
+    "path": "assets/samples/st-03/imene1.raw",
+    "length": 9996,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "imene2",
+    "filename": "imene2.raw",
+    "path": "assets/samples/st-03/imene2.raw",
+    "length": 9990,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "kermit",
+    "filename": "kermit.raw",
+    "path": "assets/samples/st-03/kermit.raw",
+    "length": 13152,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "laserdrum",
+    "filename": "laserdrum.raw",
+    "path": "assets/samples/st-03/laserdrum.raw",
+    "length": 900,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "minibell",
+    "filename": "minibell.raw",
+    "path": "assets/samples/st-03/minibell.raw",
+    "length": 11940,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "minigong",
+    "filename": "minigong.raw",
+    "path": "assets/samples/st-03/minigong.raw",
+    "length": 15100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "nice",
+    "filename": "nice.raw",
+    "path": "assets/samples/st-03/nice.raw",
+    "length": 9996,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "nitsercomp",
+    "filename": "nitsercomp.raw",
+    "path": "assets/samples/st-03/nitsercomp.raw",
+    "length": 5456,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "no",
+    "filename": "no.raw",
+    "path": "assets/samples/st-03/no.raw",
+    "length": 7772,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "onemore1",
+    "filename": "onemore1.raw",
+    "path": "assets/samples/st-03/onemore1.raw",
+    "length": 10570,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "onemore1.2",
+    "filename": "onemore1.2.raw",
+    "path": "assets/samples/st-03/onemore1.2.raw",
+    "length": 9594,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "padre",
+    "filename": "padre.raw",
+    "path": "assets/samples/st-03/padre.raw",
+    "length": 6362,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pianoplay",
+    "filename": "pianoplay.raw",
+    "path": "assets/samples/st-03/pianoplay.raw",
+    "length": 8530,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "ping",
+    "filename": "ping.raw",
+    "path": "assets/samples/st-03/ping.raw",
+    "length": 3250,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "plong",
+    "filename": "plong.raw",
+    "path": "assets/samples/st-03/plong.raw",
+    "length": 1468,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pom",
+    "filename": "pom.raw",
+    "path": "assets/samples/st-03/pom.raw",
+    "length": 938,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pompom",
+    "filename": "pompom.raw",
+    "path": "assets/samples/st-03/pompom.raw",
+    "length": 3400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushit2",
+    "filename": "pushit2.raw",
+    "path": "assets/samples/st-03/pushit2.raw",
+    "length": 3316,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushitdrum",
+    "filename": "pushitdrum.raw",
+    "path": "assets/samples/st-03/pushitdrum.raw",
+    "length": 1510,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushitscream",
+    "filename": "pushitscream.raw",
+    "path": "assets/samples/st-03/pushitscream.raw",
+    "length": 7948,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushitsound",
+    "filename": "pushitsound.raw",
+    "path": "assets/samples/st-03/pushitsound.raw",
+    "length": 2606,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushitsound2",
+    "filename": "pushitsound2.raw",
+    "path": "assets/samples/st-03/pushitsound2.raw",
+    "length": 3042,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushitsynth2",
+    "filename": "pushitsynth2.raw",
+    "path": "assets/samples/st-03/pushitsynth2.raw",
+    "length": 3196,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushitsynth3",
+    "filename": "pushitsynth3.raw",
+    "path": "assets/samples/st-03/pushitsynth3.raw",
+    "length": 2696,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "pushittalk1",
+    "filename": "pushittalk1.raw",
+    "path": "assets/samples/st-03/pushittalk1.raw",
+    "length": 9192,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "roofbass",
+    "filename": "roofbass.raw",
+    "path": "assets/samples/st-03/roofbass.raw",
+    "length": 2518,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "roofhat",
+    "filename": "roofhat.raw",
+    "path": "assets/samples/st-03/roofhat.raw",
+    "length": 3968,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "slaps",
+    "filename": "slaps.raw",
+    "path": "assets/samples/st-03/slaps.raw",
+    "length": 1550,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "smoothbell",
+    "filename": "smoothbell.raw",
+    "path": "assets/samples/st-03/smoothbell.raw",
+    "length": 8580,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "step",
+    "filename": "step.raw",
+    "path": "assets/samples/st-03/step.raw",
+    "length": 1396,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "stringa",
+    "filename": "stringa.raw",
+    "path": "assets/samples/st-03/stringa.raw",
+    "length": 14898,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "synthguitar",
+    "filename": "synthguitar.raw",
+    "path": "assets/samples/st-03/synthguitar.raw",
+    "length": 2016,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "takeover",
+    "filename": "takeover.raw",
+    "path": "assets/samples/st-03/takeover.raw",
+    "length": 10232,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "tellbass",
+    "filename": "tellbass.raw",
+    "path": "assets/samples/st-03/tellbass.raw",
+    "length": 2228,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "tellpiano",
+    "filename": "tellpiano.raw",
+    "path": "assets/samples/st-03/tellpiano.raw",
+    "length": 3664,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "tellsong",
+    "filename": "tellsong.raw",
+    "path": "assets/samples/st-03/tellsong.raw",
+    "length": 9954,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thebassdrum",
+    "filename": "thebassdrum.raw",
+    "path": "assets/samples/st-03/thebassdrum.raw",
+    "length": 1922,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "theclaps",
+    "filename": "theclaps.raw",
+    "path": "assets/samples/st-03/theclaps.raw",
+    "length": 486,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thecymbal",
+    "filename": "thecymbal.raw",
+    "path": "assets/samples/st-03/thecymbal.raw",
+    "length": 7086,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thecymbal2",
+    "filename": "thecymbal2.raw",
+    "path": "assets/samples/st-03/thecymbal2.raw",
+    "length": 9996,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thehihatclosed",
+    "filename": "thehihatclosed.raw",
+    "path": "assets/samples/st-03/thehihatclosed.raw",
+    "length": 1062,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thehihatopen",
+    "filename": "thehihatopen.raw",
+    "path": "assets/samples/st-03/thehihatopen.raw",
+    "length": 6200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thesnaredrum",
+    "filename": "thesnaredrum.raw",
+    "path": "assets/samples/st-03/thesnaredrum.raw",
+    "length": 1544,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thesnaredrum1",
+    "filename": "thesnaredrum1.raw",
+    "path": "assets/samples/st-03/thesnaredrum1.raw",
+    "length": 6738,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thesnaredrum2",
+    "filename": "thesnaredrum2.raw",
+    "path": "assets/samples/st-03/thesnaredrum2.raw",
+    "length": 1548,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thetom1",
+    "filename": "thetom1.raw",
+    "path": "assets/samples/st-03/thetom1.raw",
+    "length": 4376,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thetom2",
+    "filename": "thetom2.raw",
+    "path": "assets/samples/st-03/thetom2.raw",
+    "length": 1876,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "thetom3",
+    "filename": "thetom3.raw",
+    "path": "assets/samples/st-03/thetom3.raw",
+    "length": 2324,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "tincan",
+    "filename": "tincan.raw",
+    "path": "assets/samples/st-03/tincan.raw",
+    "length": 1446,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "tincan2",
+    "filename": "tincan2.raw",
+    "path": "assets/samples/st-03/tincan2.raw",
+    "length": 2504,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "water",
+    "filename": "water.raw",
+    "path": "assets/samples/st-03/water.raw",
+    "length": 9993,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "whistle2",
+    "filename": "whistle2.raw",
+    "path": "assets/samples/st-03/whistle2.raw",
+    "length": 3656,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "whistle3",
+    "filename": "whistle3.raw",
+    "path": "assets/samples/st-03/whistle3.raw",
+    "length": 2722,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "yellonoise",
+    "filename": "yellonoise.raw",
+    "path": "assets/samples/st-03/yellonoise.raw",
+    "length": 9992,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "yellosound1",
+    "filename": "yellosound1.raw",
+    "path": "assets/samples/st-03/yellosound1.raw",
+    "length": 5400,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-03",
+    "name": "yellosound2",
+    "filename": "yellosound2.raw",
+    "path": "assets/samples/st-03/yellosound2.raw",
+    "length": 8028,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Banjo1",
+    "filename": "Banjo1.raw",
+    "path": "assets/samples/st-04/Banjo1.raw",
+    "length": 4096,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bass1",
+    "filename": "Bass1.raw",
+    "path": "assets/samples/st-04/Bass1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bass2",
+    "filename": "Bass2.raw",
+    "path": "assets/samples/st-04/Bass2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bass3",
+    "filename": "Bass3.raw",
+    "path": "assets/samples/st-04/Bass3.raw",
+    "length": 9794,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bass4",
+    "filename": "Bass4.raw",
+    "path": "assets/samples/st-04/Bass4.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bass5",
+    "filename": "Bass5.raw",
+    "path": "assets/samples/st-04/Bass5.raw",
+    "length": 3970,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bass6",
+    "filename": "Bass6.raw",
+    "path": "assets/samples/st-04/Bass6.raw",
+    "length": 1442,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bdrum1",
+    "filename": "Bdrum1.raw",
+    "path": "assets/samples/st-04/Bdrum1.raw",
+    "length": 7842,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bdrum2",
+    "filename": "Bdrum2.raw",
+    "path": "assets/samples/st-04/Bdrum2.raw",
+    "length": 898,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bdrum3",
+    "filename": "Bdrum3.raw",
+    "path": "assets/samples/st-04/Bdrum3.raw",
+    "length": 5160,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bdrum4",
+    "filename": "Bdrum4.raw",
+    "path": "assets/samples/st-04/Bdrum4.raw",
+    "length": 674,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Blech1",
+    "filename": "Blech1.raw",
+    "path": "assets/samples/st-04/Blech1.raw",
+    "length": 6658,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Blech2",
+    "filename": "Blech2.raw",
+    "path": "assets/samples/st-04/Blech2.raw",
+    "length": 5698,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Blech3",
+    "filename": "Blech3.raw",
+    "path": "assets/samples/st-04/Blech3.raw",
+    "length": 7362,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Blech4",
+    "filename": "Blech4.raw",
+    "path": "assets/samples/st-04/Blech4.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Blech5",
+    "filename": "Blech5.raw",
+    "path": "assets/samples/st-04/Blech5.raw",
+    "length": 8866,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Blub1",
+    "filename": "Blub1.raw",
+    "path": "assets/samples/st-04/Blub1.raw",
+    "length": 7522,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Blub2",
+    "filename": "Blub2.raw",
+    "path": "assets/samples/st-04/Blub2.raw",
+    "length": 7682,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bongo1",
+    "filename": "Bongo1.raw",
+    "path": "assets/samples/st-04/Bongo1.raw",
+    "length": 3306,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bsynth1",
+    "filename": "Bsynth1.raw",
+    "path": "assets/samples/st-04/Bsynth1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bsynth2",
+    "filename": "Bsynth2.raw",
+    "path": "assets/samples/st-04/Bsynth2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bsynth3",
+    "filename": "Bsynth3.raw",
+    "path": "assets/samples/st-04/Bsynth3.raw",
+    "length": 9538,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bsynth4",
+    "filename": "Bsynth4.raw",
+    "path": "assets/samples/st-04/Bsynth4.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Bsynth5",
+    "filename": "Bsynth5.raw",
+    "path": "assets/samples/st-04/Bsynth5.raw",
+    "length": 9410,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Burp1",
+    "filename": "Burp1.raw",
+    "path": "assets/samples/st-04/Burp1.raw",
+    "length": 4006,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Burpa1",
+    "filename": "Burpa1.raw",
+    "path": "assets/samples/st-04/Burpa1.raw",
+    "length": 4392,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Chopper1",
+    "filename": "Chopper1.raw",
+    "path": "assets/samples/st-04/Chopper1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Chor1",
+    "filename": "Chor1.raw",
+    "path": "assets/samples/st-04/Chor1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Claps1",
+    "filename": "Claps1.raw",
+    "path": "assets/samples/st-04/Claps1.raw",
+    "length": 2652,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Crystal1",
+    "filename": "Crystal1.raw",
+    "path": "assets/samples/st-04/Crystal1.raw",
+    "length": 1036,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Donner1",
+    "filename": "Donner1.raw",
+    "path": "assets/samples/st-04/Donner1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Door1",
+    "filename": "Door1.raw",
+    "path": "assets/samples/st-04/Door1.raw",
+    "length": 9088,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Drake1",
+    "filename": "Drake1.raw",
+    "path": "assets/samples/st-04/Drake1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Flute1",
+    "filename": "Flute1.raw",
+    "path": "assets/samples/st-04/Flute1.raw",
+    "length": 4098,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Future1",
+    "filename": "Future1.raw",
+    "path": "assets/samples/st-04/Future1.raw",
+    "length": 9538,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Future2",
+    "filename": "Future2.raw",
+    "path": "assets/samples/st-04/Future2.raw",
+    "length": 7042,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Future3",
+    "filename": "Future3.raw",
+    "path": "assets/samples/st-04/Future3.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Future4",
+    "filename": "Future4.raw",
+    "path": "assets/samples/st-04/Future4.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Future5",
+    "filename": "Future5.raw",
+    "path": "assets/samples/st-04/Future5.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Future6",
+    "filename": "Future6.raw",
+    "path": "assets/samples/st-04/Future6.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Future7",
+    "filename": "Future7.raw",
+    "path": "assets/samples/st-04/Future7.raw",
+    "length": 8386,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr1",
+    "filename": "Geschirr1.raw",
+    "path": "assets/samples/st-04/Geschirr1.raw",
+    "length": 6690,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr2",
+    "filename": "Geschirr2.raw",
+    "path": "assets/samples/st-04/Geschirr2.raw",
+    "length": 8898,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr3",
+    "filename": "Geschirr3.raw",
+    "path": "assets/samples/st-04/Geschirr3.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr4",
+    "filename": "Geschirr4.raw",
+    "path": "assets/samples/st-04/Geschirr4.raw",
+    "length": 930,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr5",
+    "filename": "Geschirr5.raw",
+    "path": "assets/samples/st-04/Geschirr5.raw",
+    "length": 7554,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr6",
+    "filename": "Geschirr6.raw",
+    "path": "assets/samples/st-04/Geschirr6.raw",
+    "length": 5890,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr7",
+    "filename": "Geschirr7.raw",
+    "path": "assets/samples/st-04/Geschirr7.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr8",
+    "filename": "Geschirr8.raw",
+    "path": "assets/samples/st-04/Geschirr8.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Geschirr9",
+    "filename": "Geschirr9.raw",
+    "path": "assets/samples/st-04/Geschirr9.raw",
+    "length": 8322,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Glas1",
+    "filename": "Glas1.raw",
+    "path": "assets/samples/st-04/Glas1.raw",
+    "length": 6946,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Guitar1",
+    "filename": "Guitar1.raw",
+    "path": "assets/samples/st-04/Guitar1.raw",
+    "length": 8192,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Guitar2",
+    "filename": "Guitar2.raw",
+    "path": "assets/samples/st-04/Guitar2.raw",
+    "length": 9406,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Guitar3",
+    "filename": "Guitar3.raw",
+    "path": "assets/samples/st-04/Guitar3.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Guitar4",
+    "filename": "Guitar4.raw",
+    "path": "assets/samples/st-04/Guitar4.raw",
+    "length": 7614,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Guitar5",
+    "filename": "Guitar5.raw",
+    "path": "assets/samples/st-04/Guitar5.raw",
+    "length": 3778,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Holz1",
+    "filename": "Holz1.raw",
+    "path": "assets/samples/st-04/Holz1.raw",
+    "length": 3298,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Holz2",
+    "filename": "Holz2.raw",
+    "path": "assets/samples/st-04/Holz2.raw",
+    "length": 2690,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Holz3",
+    "filename": "Holz3.raw",
+    "path": "assets/samples/st-04/Holz3.raw",
+    "length": 4546,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Holz4",
+    "filename": "Holz4.raw",
+    "path": "assets/samples/st-04/Holz4.raw",
+    "length": 7138,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Hua1",
+    "filename": "Hua1.raw",
+    "path": "assets/samples/st-04/Hua1.raw",
+    "length": 9858,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Hui1",
+    "filename": "Hui1.raw",
+    "path": "assets/samples/st-04/Hui1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Hui2",
+    "filename": "Hui2.raw",
+    "path": "assets/samples/st-04/Hui2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "ILoveYou",
+    "filename": "ILoveYou.raw",
+    "path": "assets/samples/st-04/ILoveYou.raw",
+    "length": 6988,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Klirr1",
+    "filename": "Klirr1.raw",
+    "path": "assets/samples/st-04/Klirr1.raw",
+    "length": 5070,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Orgel1",
+    "filename": "Orgel1.raw",
+    "path": "assets/samples/st-04/Orgel1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Orgel2",
+    "filename": "Orgel2.raw",
+    "path": "assets/samples/st-04/Orgel2.raw",
+    "length": 2242,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Percus1",
+    "filename": "Percus1.raw",
+    "path": "assets/samples/st-04/Percus1.raw",
+    "length": 4518,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Pop1",
+    "filename": "Pop1.raw",
+    "path": "assets/samples/st-04/Pop1.raw",
+    "length": 1506,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Schirch1",
+    "filename": "Schirch1.raw",
+    "path": "assets/samples/st-04/Schirch1.raw",
+    "length": 8674,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Schirch2",
+    "filename": "Schirch2.raw",
+    "path": "assets/samples/st-04/Schirch2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Schuss1",
+    "filename": "Schuss1.raw",
+    "path": "assets/samples/st-04/Schuss1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Scratch1",
+    "filename": "Scratch1.raw",
+    "path": "assets/samples/st-04/Scratch1.raw",
+    "length": 2582,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Sdrum1",
+    "filename": "Sdrum1.raw",
+    "path": "assets/samples/st-04/Sdrum1.raw",
+    "length": 5058,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Sdrum2",
+    "filename": "Sdrum2.raw",
+    "path": "assets/samples/st-04/Sdrum2.raw",
+    "length": 4968,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Sturm1",
+    "filename": "Sturm1.raw",
+    "path": "assets/samples/st-04/Sturm1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Sturm2",
+    "filename": "Sturm2.raw",
+    "path": "assets/samples/st-04/Sturm2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Synth1",
+    "filename": "Synth1.raw",
+    "path": "assets/samples/st-04/Synth1.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Synth2",
+    "filename": "Synth2.raw",
+    "path": "assets/samples/st-04/Synth2.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Synth3",
+    "filename": "Synth3.raw",
+    "path": "assets/samples/st-04/Synth3.raw",
+    "length": 3138,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Tom1",
+    "filename": "Tom1.raw",
+    "path": "assets/samples/st-04/Tom1.raw",
+    "length": 3006,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Tom2",
+    "filename": "Tom2.raw",
+    "path": "assets/samples/st-04/Tom2.raw",
+    "length": 4376,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Tschah1",
+    "filename": "Tschah1.raw",
+    "path": "assets/samples/st-04/Tschah1.raw",
+    "length": 4480,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Voll1",
+    "filename": "Voll1.raw",
+    "path": "assets/samples/st-04/Voll1.raw",
+    "length": 5858,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Voll2",
+    "filename": "Voll2.raw",
+    "path": "assets/samples/st-04/Voll2.raw",
+    "length": 7234,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Voll3",
+    "filename": "Voll3.raw",
+    "path": "assets/samples/st-04/Voll3.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Voll4",
+    "filename": "Voll4.raw",
+    "path": "assets/samples/st-04/Voll4.raw",
+    "length": 8706,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Voll5",
+    "filename": "Voll5.raw",
+    "path": "assets/samples/st-04/Voll5.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Warriors1",
+    "filename": "Warriors1.raw",
+    "path": "assets/samples/st-04/Warriors1.raw",
+    "length": 9088,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Water1",
+    "filename": "Water1.raw",
+    "path": "assets/samples/st-04/Water1.raw",
+    "length": 9852,
+    "sampleRate": 10026,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Yeah1",
+    "filename": "Yeah1.raw",
+    "path": "assets/samples/st-04/Yeah1.raw",
+    "length": 8514,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Zisch1",
+    "filename": "Zisch1.raw",
+    "path": "assets/samples/st-04/Zisch1.raw",
+    "length": 6402,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Zisch2",
+    "filename": "Zisch2.raw",
+    "path": "assets/samples/st-04/Zisch2.raw",
+    "length": 6050,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "Zisch3",
+    "filename": "Zisch3.raw",
+    "path": "assets/samples/st-04/Zisch3.raw",
+    "length": 6018,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "_Com1",
+    "filename": "_Com1.raw",
+    "path": "assets/samples/st-04/_Com1.raw",
+    "length": 2690,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "_Com2",
+    "filename": "_Com2.raw",
+    "path": "assets/samples/st-04/_Com2.raw",
+    "length": 2722,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "_Com3",
+    "filename": "_Com3.raw",
+    "path": "assets/samples/st-04/_Com3.raw",
+    "length": 3042,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "_Com4",
+    "filename": "_Com4.raw",
+    "path": "assets/samples/st-04/_Com4.raw",
+    "length": 2882,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "_Com5",
+    "filename": "_Com5.raw",
+    "path": "assets/samples/st-04/_Com5.raw",
+    "length": 2818,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "_Com6",
+    "filename": "_Com6.raw",
+    "path": "assets/samples/st-04/_Com6.raw",
+    "length": 2210,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "kuckuck1",
+    "filename": "kuckuck1.raw",
+    "path": "assets/samples/st-04/kuckuck1.raw",
+    "length": 3280,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-04",
+    "name": "wind.long",
+    "filename": "wind.long.raw",
+    "path": "assets/samples/st-04/wind.long.raw",
+    "length": 16384,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "acoguit",
+    "filename": "acoguit.raw",
+    "path": "assets/samples/st-05/acoguit.raw",
+    "length": 7798,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "base1",
+    "filename": "base1.raw",
+    "path": "assets/samples/st-05/base1.raw",
+    "length": 2076,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bassdrum23",
+    "filename": "bassdrum23.raw",
+    "path": "assets/samples/st-05/bassdrum23.raw",
+    "length": 2950,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bassdrum24",
+    "filename": "bassdrum24.raw",
+    "path": "assets/samples/st-05/bassdrum24.raw",
+    "length": 6414,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bassdrum25",
+    "filename": "bassdrum25.raw",
+    "path": "assets/samples/st-05/bassdrum25.raw",
+    "length": 2822,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bigsnare",
+    "filename": "bigsnare.raw",
+    "path": "assets/samples/st-05/bigsnare.raw",
+    "length": 3500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bigsnare1",
+    "filename": "bigsnare1.raw",
+    "path": "assets/samples/st-05/bigsnare1.raw",
+    "length": 5200,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bigsnare2",
+    "filename": "bigsnare2.raw",
+    "path": "assets/samples/st-05/bigsnare2.raw",
+    "length": 3807,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bomm",
+    "filename": "bomm.raw",
+    "path": "assets/samples/st-05/bomm.raw",
+    "length": 10000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "brum",
+    "filename": "brum.raw",
+    "path": "assets/samples/st-05/brum.raw",
+    "length": 2684,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bum1",
+    "filename": "bum1.raw",
+    "path": "assets/samples/st-05/bum1.raw",
+    "length": 4000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "bumper",
+    "filename": "bumper.raw",
+    "path": "assets/samples/st-05/bumper.raw",
+    "length": 2079,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "cc1+2",
+    "filename": "cc1+2.raw",
+    "path": "assets/samples/st-05/cc1+2.raw",
+    "length": 12470,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "cc3+4",
+    "filename": "cc3+4.raw",
+    "path": "assets/samples/st-05/cc3+4.raw",
+    "length": 46964,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "cc4",
+    "filename": "cc4.raw",
+    "path": "assets/samples/st-05/cc4.raw",
+    "length": 24407,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "chinagong",
+    "filename": "chinagong.raw",
+    "path": "assets/samples/st-05/chinagong.raw",
+    "length": 11552,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "dingding",
+    "filename": "dingding.raw",
+    "path": "assets/samples/st-05/dingding.raw",
+    "length": 15000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "drake1",
+    "filename": "drake1.raw",
+    "path": "assets/samples/st-05/drake1.raw",
+    "length": 6300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "drip",
+    "filename": "drip.raw",
+    "path": "assets/samples/st-05/drip.raw",
+    "length": 1024,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "droehn",
+    "filename": "droehn.raw",
+    "path": "assets/samples/st-05/droehn.raw",
+    "length": 20000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "dum",
+    "filename": "dum.raw",
+    "path": "assets/samples/st-05/dum.raw",
+    "length": 2000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "edrum1",
+    "filename": "edrum1.raw",
+    "path": "assets/samples/st-05/edrum1.raw",
+    "length": 3114,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "elec-guitare",
+    "filename": "elec-guitare.raw",
+    "path": "assets/samples/st-05/elec-guitare.raw",
+    "length": 7260,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "elec-guitare4",
+    "filename": "elec-guitare4.raw",
+    "path": "assets/samples/st-05/elec-guitare4.raw",
+    "length": 9660,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "endblaster",
+    "filename": "endblaster.raw",
+    "path": "assets/samples/st-05/endblaster.raw",
+    "length": 7050,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "eug",
+    "filename": "eug.raw",
+    "path": "assets/samples/st-05/eug.raw",
+    "length": 3559,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "floete",
+    "filename": "floete.raw",
+    "path": "assets/samples/st-05/floete.raw",
+    "length": 5541,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "floete2",
+    "filename": "floete2.raw",
+    "path": "assets/samples/st-05/floete2.raw",
+    "length": 12466,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "floete3",
+    "filename": "floete3.raw",
+    "path": "assets/samples/st-05/floete3.raw",
+    "length": 6622,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "floete4",
+    "filename": "floete4.raw",
+    "path": "assets/samples/st-05/floete4.raw",
+    "length": 6926,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "floete5",
+    "filename": "floete5.raw",
+    "path": "assets/samples/st-05/floete5.raw",
+    "length": 11081,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "fugger2",
+    "filename": "fugger2.raw",
+    "path": "assets/samples/st-05/fugger2.raw",
+    "length": 37072,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "funktjunk",
+    "filename": "funktjunk.raw",
+    "path": "assets/samples/st-05/funktjunk.raw",
+    "length": 1302,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "gameover",
+    "filename": "gameover.raw",
+    "path": "assets/samples/st-05/gameover.raw",
+    "length": 6510,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "getready",
+    "filename": "getready.raw",
+    "path": "assets/samples/st-05/getready.raw",
+    "length": 4500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "groll",
+    "filename": "groll.raw",
+    "path": "assets/samples/st-05/groll.raw",
+    "length": 8082,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "guitardown",
+    "filename": "guitardown.raw",
+    "path": "assets/samples/st-05/guitardown.raw",
+    "length": 1900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "heldguitar",
+    "filename": "heldguitar.raw",
+    "path": "assets/samples/st-05/heldguitar.raw",
+    "length": 2423,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "highhat8",
+    "filename": "highhat8.raw",
+    "path": "assets/samples/st-05/highhat8.raw",
+    "length": 1385,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "hihat6",
+    "filename": "hihat6.raw",
+    "path": "assets/samples/st-05/hihat6.raw",
+    "length": 2000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "hohlbasdrum",
+    "filename": "hohlbasdrum.raw",
+    "path": "assets/samples/st-05/hohlbasdrum.raw",
+    "length": 3868,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "hohlsnaredrum",
+    "filename": "hohlsnaredrum.raw",
+    "path": "assets/samples/st-05/hohlsnaredrum.raw",
+    "length": 4835,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "impossible4",
+    "filename": "impossible4.raw",
+    "path": "assets/samples/st-05/impossible4.raw",
+    "length": 31940,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "jamigo low sdrum",
+    "filename": "jamigo low sdrum.raw",
+    "path": "assets/samples/st-05/jamigo low sdrum.raw",
+    "length": 5670,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "jamigosdrum",
+    "filename": "jamigosdrum.raw",
+    "path": "assets/samples/st-05/jamigosdrum.raw",
+    "length": 3960,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "laser",
+    "filename": "laser.raw",
+    "path": "assets/samples/st-05/laser.raw",
+    "length": 1500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "laugh",
+    "filename": "laugh.raw",
+    "path": "assets/samples/st-05/laugh.raw",
+    "length": 20000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "mark2",
+    "filename": "mark2.raw",
+    "path": "assets/samples/st-05/mark2.raw",
+    "length": 1132,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "monstergong",
+    "filename": "monstergong.raw",
+    "path": "assets/samples/st-05/monstergong.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "motor",
+    "filename": "motor.raw",
+    "path": "assets/samples/st-05/motor.raw",
+    "length": 6000,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "nonstop",
+    "filename": "nonstop.raw",
+    "path": "assets/samples/st-05/nonstop.raw",
+    "length": 6602,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "ohhh1",
+    "filename": "ohhh1.raw",
+    "path": "assets/samples/st-05/ohhh1.raw",
+    "length": 9686,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "operator",
+    "filename": "operator.raw",
+    "path": "assets/samples/st-05/operator.raw",
+    "length": 16300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "pock",
+    "filename": "pock.raw",
+    "path": "assets/samples/st-05/pock.raw",
+    "length": 624,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "pock4",
+    "filename": "pock4.raw",
+    "path": "assets/samples/st-05/pock4.raw",
+    "length": 1385,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "ptschiu",
+    "filename": "ptschiu.raw",
+    "path": "assets/samples/st-05/ptschiu.raw",
+    "length": 1607,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "rguitar1",
+    "filename": "rguitar1.raw",
+    "path": "assets/samples/st-05/rguitar1.raw",
+    "length": 31364,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "rpiano",
+    "filename": "rpiano.raw",
+    "path": "assets/samples/st-05/rpiano.raw",
+    "length": 4688,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "secret sound",
+    "filename": "secret sound.raw",
+    "path": "assets/samples/st-05/secret sound.raw",
+    "length": 8969,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "short",
+    "filename": "short.raw",
+    "path": "assets/samples/st-05/short.raw",
+    "length": 1128,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "shot3",
+    "filename": "shot3.raw",
+    "path": "assets/samples/st-05/shot3.raw",
+    "length": 6500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "snare12",
+    "filename": "snare12.raw",
+    "path": "assets/samples/st-05/snare12.raw",
+    "length": 4140,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "snare15",
+    "filename": "snare15.raw",
+    "path": "assets/samples/st-05/snare15.raw",
+    "length": 3500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "snare21",
+    "filename": "snare21.raw",
+    "path": "assets/samples/st-05/snare21.raw",
+    "length": 3002,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "snaredrum",
+    "filename": "snaredrum.raw",
+    "path": "assets/samples/st-05/snaredrum.raw",
+    "length": 5591,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "snaredrum70",
+    "filename": "snaredrum70.raw",
+    "path": "assets/samples/st-05/snaredrum70.raw",
+    "length": 6926,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "snaredrum8",
+    "filename": "snaredrum8.raw",
+    "path": "assets/samples/st-05/snaredrum8.raw",
+    "length": 4290,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "speech3",
+    "filename": "speech3.raw",
+    "path": "assets/samples/st-05/speech3.raw",
+    "length": 4972,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "starsnare",
+    "filename": "starsnare.raw",
+    "path": "assets/samples/st-05/starsnare.raw",
+    "length": 5468,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "synth4",
+    "filename": "synth4.raw",
+    "path": "assets/samples/st-05/synth4.raw",
+    "length": 5640,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "synth5",
+    "filename": "synth5.raw",
+    "path": "assets/samples/st-05/synth5.raw",
+    "length": 13054,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "synth6",
+    "filename": "synth6.raw",
+    "path": "assets/samples/st-05/synth6.raw",
+    "length": 2091,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "synth9",
+    "filename": "synth9.raw",
+    "path": "assets/samples/st-05/synth9.raw",
+    "length": 9196,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "synthgong",
+    "filename": "synthgong.raw",
+    "path": "assets/samples/st-05/synthgong.raw",
+    "length": 16553,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "technobass2",
+    "filename": "technobass2.raw",
+    "path": "assets/samples/st-05/technobass2.raw",
+    "length": 3372,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "tom1",
+    "filename": "tom1.raw",
+    "path": "assets/samples/st-05/tom1.raw",
+    "length": 3300,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "tomdrum",
+    "filename": "tomdrum.raw",
+    "path": "assets/samples/st-05/tomdrum.raw",
+    "length": 3953,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "tomdrum2",
+    "filename": "tomdrum2.raw",
+    "path": "assets/samples/st-05/tomdrum2.raw",
+    "length": 4322,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "tomtom4",
+    "filename": "tomtom4.raw",
+    "path": "assets/samples/st-05/tomtom4.raw",
+    "length": 2770,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "tsong2",
+    "filename": "tsong2.raw",
+    "path": "assets/samples/st-05/tsong2.raw",
+    "length": 28950,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "uaaa2",
+    "filename": "uaaa2.raw",
+    "path": "assets/samples/st-05/uaaa2.raw",
+    "length": 5500,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "umpf",
+    "filename": "umpf.raw",
+    "path": "assets/samples/st-05/umpf.raw",
+    "length": 3939,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "uuh",
+    "filename": "uuh.raw",
+    "path": "assets/samples/st-05/uuh.raw",
+    "length": 4041,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "vclaps2",
+    "filename": "vclaps2.raw",
+    "path": "assets/samples/st-05/vclaps2.raw",
+    "length": 3734,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "victoryguitar",
+    "filename": "victoryguitar.raw",
+    "path": "assets/samples/st-05/victoryguitar.raw",
+    "length": 9632,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "vixenbass",
+    "filename": "vixenbass.raw",
+    "path": "assets/samples/st-05/vixenbass.raw",
+    "length": 3060,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "vixenbassdrum",
+    "filename": "vixenbassdrum.raw",
+    "path": "assets/samples/st-05/vixenbassdrum.raw",
+    "length": 4130,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "vixenbongo",
+    "filename": "vixenbongo.raw",
+    "path": "assets/samples/st-05/vixenbongo.raw",
+    "length": 3110,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "vixensnare",
+    "filename": "vixensnare.raw",
+    "path": "assets/samples/st-05/vixensnare.raw",
+    "length": 4100,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "vixensnare2",
+    "filename": "vixensnare2.raw",
+    "path": "assets/samples/st-05/vixensnare2.raw",
+    "length": 3440,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "vwood",
+    "filename": "vwood.raw",
+    "path": "assets/samples/st-05/vwood.raw",
+    "length": 440,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "warrior3",
+    "filename": "warrior3.raw",
+    "path": "assets/samples/st-05/warrior3.raw",
+    "length": 5737,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "wind",
+    "filename": "wind.raw",
+    "path": "assets/samples/st-05/wind.raw",
+    "length": 9900,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "zent camera",
+    "filename": "zent camera.raw",
+    "path": "assets/samples/st-05/zent camera.raw",
+    "length": 4448,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "zent effekt",
+    "filename": "zent effekt.raw",
+    "path": "assets/samples/st-05/zent effekt.raw",
+    "length": 3868,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "zent effekt3",
+    "filename": "zent effekt3.raw",
+    "path": "assets/samples/st-05/zent effekt3.raw",
+    "length": 3868,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "zent effekt4",
+    "filename": "zent effekt4.raw",
+    "path": "assets/samples/st-05/zent effekt4.raw",
+    "length": 2902,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "zent effekt5",
+    "filename": "zent effekt5.raw",
+    "path": "assets/samples/st-05/zent effekt5.raw",
+    "length": 10154,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "zent laser",
+    "filename": "zent laser.raw",
+    "path": "assets/samples/st-05/zent laser.raw",
+    "length": 2417,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  },
+  {
+    "disk": "ST-05",
+    "name": "zupp",
+    "filename": "zupp.raw",
+    "path": "assets/samples/st-05/zupp.raw",
+    "length": 1335,
+    "sampleRate": 8363,
+    "loopStart": 0,
+    "loopLength": 0
+  }
+]

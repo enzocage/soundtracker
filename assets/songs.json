@@ -1,0 +1,292 @@
+[
+  {
+    "id": "7",
+    "filename": "7.mod",
+    "title": "7",
+    "author": "Karsten Obarski",
+    "year": "1988-1990",
+    "format": "Protracker / ST",
+    "path": "assets/mods/7.mod",
+    "size": 102768
+  },
+  {
+    "id": "action-jingle",
+    "filename": "action-jingle.mod",
+    "title": "Action-Jingle",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/action-jingle.mod",
+    "size": 28494
+  },
+  {
+    "id": "action1",
+    "filename": "action1.mod",
+    "title": "Action1",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/action1.mod",
+    "size": 31566
+  },
+  {
+    "id": "action2",
+    "filename": "action2.mod",
+    "title": "Action2",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/action2.mod",
+    "size": 31566
+  },
+  {
+    "id": "action3",
+    "filename": "action3.mod",
+    "title": "Action3",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/action3.mod",
+    "size": 32590
+  },
+  {
+    "id": "amegas",
+    "filename": "amegas.mod",
+    "title": "Amegas",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/amegas.mod",
+    "size": 68864
+  },
+  {
+    "id": "blueberry",
+    "filename": "blueberry.mod",
+    "title": "Blueberry",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/blueberry.mod",
+    "size": 71560
+  },
+  {
+    "id": "bluesong",
+    "filename": "bluesong.mod",
+    "title": "Bluesong",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/bluesong.mod",
+    "size": 78264
+  },
+  {
+    "id": "crystalhammer",
+    "filename": "crystalhammer.mod",
+    "title": "Crystalhammer",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/crystalhammer.mod",
+    "size": 68950
+  },
+  {
+    "id": "demo2",
+    "filename": "demo2.mod",
+    "title": "Demo2",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/demo2.mod",
+    "size": 41572
+  },
+  {
+    "id": "drum01",
+    "filename": "drum01.mod",
+    "title": "Drum01",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/drum01.mod",
+    "size": 15820
+  },
+  {
+    "id": "drum03",
+    "filename": "drum03.mod",
+    "title": "Drum03",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/drum03.mod",
+    "size": 28472
+  },
+  {
+    "id": "endtheme",
+    "filename": "endtheme.mod",
+    "title": "Endtheme",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/endtheme.mod",
+    "size": 33896
+  },
+  {
+    "id": "hymn_to_yezz",
+    "filename": "hymn to yezz.mod",
+    "title": "Hymn To Yezz",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/hymn to yezz.mod",
+    "size": 53520
+  },
+  {
+    "id": "jackdance",
+    "filename": "jackdance.mod",
+    "title": "Jackdance",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/jackdance.mod",
+    "size": 63364
+  },
+  {
+    "id": "jackdance_ii",
+    "filename": "jackdance ii.mod",
+    "title": "Jackdance Ii",
+    "author": "Karsten Obarski",
+    "year": "1988-1990",
+    "format": "Protracker / ST",
+    "path": "assets/mods/jackdance ii.mod",
+    "size": 35856
+  },
+  {
+    "id": "lepeltheme",
+    "filename": "lepeltheme.mod",
+    "title": "Lepeltheme",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/lepeltheme.mod",
+    "size": 76412
+  },
+  {
+    "id": "newsong",
+    "filename": "newsong.mod",
+    "title": "Newsong",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/newsong.mod",
+    "size": 57240
+  },
+  {
+    "id": "oiltitle",
+    "filename": "oiltitle.mod",
+    "title": "Oiltitle",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/oiltitle.mod",
+    "size": 69776
+  },
+  {
+    "id": "pretend",
+    "filename": "pretend.mod",
+    "title": "Pretend",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/pretend.mod",
+    "size": 25220
+  },
+  {
+    "id": "rallyemaster",
+    "filename": "rallyemaster.mod",
+    "title": "Rallyemaster",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/rallyemaster.mod",
+    "size": 84712
+  },
+  {
+    "id": "rallyemaster_ii",
+    "filename": "rallyemaster ii.mod",
+    "title": "Rallyemaster Ii",
+    "author": "Karsten Obarski",
+    "year": "1988-1990",
+    "format": "Protracker / ST",
+    "path": "assets/mods/rallyemaster ii.mod",
+    "size": 76492
+  },
+  {
+    "id": "sleepwalk",
+    "filename": "sleepwalk.mod",
+    "title": "Sleepwalk",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/sleepwalk.mod",
+    "size": 62316
+  },
+  {
+    "id": "song",
+    "filename": "song.mod",
+    "title": "Song",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/song.mod",
+    "size": 40440
+  },
+  {
+    "id": "tank-battle",
+    "filename": "tank-battle.mod",
+    "title": "Tank-Battle",
+    "author": "Karsten Obarski",
+    "year": "1988-1990",
+    "format": "Protracker / ST",
+    "path": "assets/mods/tank-battle.mod",
+    "size": 39800
+  },
+  {
+    "id": "tankscores",
+    "filename": "tankscores.mod",
+    "title": "Tankscores",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/tankscores.mod",
+    "size": 57068
+  },
+  {
+    "id": "tanktitle",
+    "filename": "tanktitle.mod",
+    "title": "Tanktitle",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/tanktitle.mod",
+    "size": 82764
+  },
+  {
+    "id": "telephone",
+    "filename": "telephone.mod",
+    "title": "Telephone",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/telephone.mod",
+    "size": 45544
+  },
+  {
+    "id": "walker",
+    "filename": "walker.mod",
+    "title": "Walker",
+    "author": "Karsten Obarski",
+    "year": "1987-1988",
+    "format": "Soundtracker (15 Samples)",
+    "path": "assets/mods/walker.mod",
+    "size": 58012
+  }
+]
