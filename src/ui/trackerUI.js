@@ -104,6 +104,7 @@ export class TrackerUI {
     this.modalWaveEditor = document.getElementById("modal-wave-editor");
     this.modalDiskOps = document.getElementById("modal-disk-ops");
     this.modalHelp = document.getElementById("modal-help");
+    this.modalLegal = document.getElementById("modal-legal");
 
     // Oscilloscope canvases
     for (let i = 0; i < 4; i++) {
@@ -159,15 +160,9 @@ export class TrackerUI {
     this.bindIncDec("btn-replen-inc", "btn-replen-dec", () => this.changeReplen(2), () => this.changeReplen(-2));
 
     // Action Buttons
-    this.btnUsePreset.addEventListener("click", () => {
-      this.openModal(this.modalSampleBrowser);
-    });
-    this.btnSaveSong.addEventListener("click", () => {
-      this.openModal(this.modalDiskOps);
-    });
-    this.btnLoadSong.addEventListener("click", () => {
-      this.openModal(this.modalDiskOps);
-    });
+    this.btnUsePreset.addEventListener("click", () => this.openModal(this.modalSampleBrowser));
+    this.btnSaveSong.addEventListener("click", () => this.openModal(this.modalDiskOps));
+    this.btnLoadSong.addEventListener("click", () => this.openModal(this.modalDiskOps));
     this.btnLoadSample.addEventListener("click", () => {
       document.getElementById("file-sample-input").click();
     });
@@ -180,6 +175,7 @@ export class TrackerUI {
       this.drawWaveformEditor();
     });
     document.getElementById("btn-open-help").addEventListener("click", () => this.openModal(this.modalHelp));
+    document.getElementById("btn-open-legal").addEventListener("click", () => this.openModal(this.modalLegal));
 
     // Audio Filter Toggle
     document.getElementById("btn-toggle-filter").addEventListener("click", () => {
@@ -199,6 +195,7 @@ export class TrackerUI {
     document.getElementById("close-wave-editor").addEventListener("click", () => this.closeModal(this.modalWaveEditor));
     document.getElementById("close-disk-ops").addEventListener("click", () => this.closeModal(this.modalDiskOps));
     document.getElementById("close-help").addEventListener("click", () => this.closeModal(this.modalHelp));
+    document.getElementById("close-legal").addEventListener("click", () => this.closeModal(this.modalLegal));
 
     // File Input Handlers
     document.getElementById("file-mod-input").addEventListener("change", (e) => this.handleModFileUpload(e));
@@ -265,11 +262,11 @@ export class TrackerUI {
   }
 
   openModal(modal) {
-    modal.classList.remove("hidden");
+    if (modal) modal.classList.remove("hidden");
   }
 
   closeModal(modal) {
-    modal.classList.add("hidden");
+    if (modal) modal.classList.add("hidden");
   }
 
   getCurrentSample() {
@@ -450,7 +447,6 @@ export class TrackerUI {
         this.patternMatrix.appendChild(rowEl);
       }
     } else {
-      // Update cell contents and active row highlight
       for (let r = 0; r < 64; r++) {
         const rowEl = this.patternMatrix.children[r];
         const isActive = (r === this.cursorRow);
@@ -474,7 +470,6 @@ export class TrackerUI {
       }
     }
 
-    // Center scrolling on active row
     const rowHeight = 24;
     const visibleOffset = 180;
     const targetY = -this.cursorRow * rowHeight + visibleOffset;
@@ -485,7 +480,6 @@ export class TrackerUI {
   handleKeyDown(e) {
     if (e.target.tagName === "INPUT") return;
 
-    // Space: Toggle Play / Stop
     if (e.code === "Space") {
       e.preventDefault();
       if (this.player.isPlaying) {
@@ -496,7 +490,6 @@ export class TrackerUI {
       return;
     }
 
-    // Tab: Switch Channel
     if (e.code === "Tab") {
       e.preventDefault();
       this.cursorChannel = (this.cursorChannel + 1) % 4;
@@ -504,7 +497,6 @@ export class TrackerUI {
       return;
     }
 
-    // Up / Down: Move row
     if (e.code === "ArrowUp") {
       e.preventDefault();
       this.cursorRow = (this.cursorRow + 63) % 64;
@@ -518,7 +510,6 @@ export class TrackerUI {
       return;
     }
 
-    // Left / Right: Move channel / cursor column
     if (e.code === "ArrowLeft") {
       e.preventDefault();
       if (this.cursorCol > 0) {
@@ -542,7 +533,6 @@ export class TrackerUI {
       return;
     }
 
-    // Delete / Backspace: Erase cell
     if (e.code === "Delete" || e.code === "Backspace") {
       e.preventDefault();
       const pattern = this.player.getCurrentPattern();
@@ -558,16 +548,15 @@ export class TrackerUI {
       return;
     }
 
-    // Piano Note Keys (Z, S, X, D, C, V, G, B, H, N, J, M, Q, 2, W, 3, E, R...)
     const noteName = KEYBOARD_NOTE_MAP[e.code];
     if (noteName) {
       e.preventDefault();
-      const period = noteNameToPeriod(noteName);
+      const s = this.getCurrentSample();
+      const ft = s ? s.finetune : 0;
+      const period = noteNameToPeriod(noteName, ft);
       
-      // Live audio preview of the triggered note
       this.player.previewNote(this.currentPreset, period, 64, this.cursorChannel);
 
-      // In edit mode, record note into pattern cell
       if (this.editMode) {
         const pattern = this.player.getCurrentPattern();
         if (pattern) {
@@ -582,22 +571,21 @@ export class TrackerUI {
       return;
     }
 
-    // Hex Digit Keys (0-9, A-F) for Effect / Instrument editing
     if (/^[0-9a-fA-F]$/.test(e.key) && this.editMode) {
       e.preventDefault();
       const hexVal = parseInt(e.key, 16);
       const pattern = this.player.getCurrentPattern();
       if (pattern) {
         const cell = pattern[this.cursorRow][this.cursorChannel];
-        if (this.cursorCol === 1) { // Sample Hi
+        if (this.cursorCol === 1) {
           cell.sample = ((hexVal & 0x01) << 4) | (cell.sample & 0x0F);
-        } else if (this.cursorCol === 2) { // Sample Lo
+        } else if (this.cursorCol === 2) {
           cell.sample = (cell.sample & 0x10) | (hexVal & 0x0F);
-        } else if (this.cursorCol === 3) { // Effect
+        } else if (this.cursorCol === 3) {
           cell.effect = hexVal & 0x0F;
-        } else if (this.cursorCol === 4) { // Param Hi
+        } else if (this.cursorCol === 4) {
           cell.param = (hexVal << 4) | (cell.param & 0x0F);
-        } else if (this.cursorCol === 5) { // Param Lo
+        } else if (this.cursorCol === 5) {
           cell.param = (cell.param & 0xF0) | hexVal;
         }
         this.updatePatternMatrix(false);
@@ -661,7 +649,6 @@ export class TrackerUI {
         ctx.fillStyle = "#000000";
         ctx.fillRect(0, 0, w, h);
 
-        // Center line
         ctx.strokeStyle = "#1a3824";
         ctx.lineWidth = 1;
         ctx.beginPath();
@@ -669,7 +656,6 @@ export class TrackerUI {
         ctx.lineTo(w, h / 2);
         ctx.stroke();
 
-        // Waveform
         const wave = ch.getWaveform();
         ctx.strokeStyle = ch.muted ? "#444444" : "#00d8f8";
         ctx.lineWidth = 2;
@@ -684,7 +670,6 @@ export class TrackerUI {
         }
         ctx.stroke();
 
-        // VU Peak Bar
         const vuWidth = Math.min(w, ch.vu * w * 1.5);
         ctx.fillStyle = ch.vu > 0.8 ? "#ff2020" : (ch.vu > 0.4 ? "#ffaa00" : "#00ff66");
         ctx.fillRect(0, h - 3, vuWidth, 3);
@@ -850,7 +835,6 @@ export class TrackerUI {
 
     const s = this.getCurrentSample();
     if (!s || s.length === 0) {
-      // Allocate 512 bytes if empty
       s.length = 512;
       s.data = new Float32Array(512);
       s.repeatOffset = 0;
@@ -933,7 +917,6 @@ export class TrackerUI {
     ctx.fillStyle = "#000000";
     ctx.fillRect(0, 0, w, h);
 
-    // Center line
     ctx.strokeStyle = "#204820";
     ctx.lineWidth = 1;
     ctx.beginPath();
@@ -949,7 +932,6 @@ export class TrackerUI {
       return;
     }
 
-    // Loop Region Overlay
     if (s.repeatLength > 2) {
       const loopX1 = (s.repeatOffset / s.length) * w;
       const loopX2 = ((s.repeatOffset + s.repeatLength) / s.length) * w;
@@ -963,7 +945,6 @@ export class TrackerUI {
       ctx.stroke();
     }
 
-    // Waveform
     ctx.strokeStyle = "#00ff88";
     ctx.lineWidth = 2;
     ctx.beginPath();
@@ -1026,13 +1007,12 @@ export class TrackerUI {
 
   exportWavFile() {
     const sampleRate = 44100;
-    const durationSec = 60; // Render 60 seconds of song
+    const durationSec = 60;
     const totalSamples = sampleRate * durationSec;
 
     const left = new Float32Array(totalSamples);
     const right = new Float32Array(totalSamples);
 
-    // Save playback position
     const oldPos = this.player.songPos;
     const oldRow = this.player.row;
     const oldPlaying = this.player.isPlaying;
@@ -1055,7 +1035,6 @@ export class TrackerUI {
       sampleIdx += blockLen;
     }
 
-    // Restore state
     this.player.songPos = oldPos;
     this.player.row = oldRow;
     this.player.isPlaying = oldPlaying;
@@ -1070,7 +1049,6 @@ export class TrackerUI {
   }
 }
 
-// Instantiate UI when DOM is ready
 window.addEventListener("DOMContentLoaded", () => {
   window.trackerApp = new TrackerUI();
 });
